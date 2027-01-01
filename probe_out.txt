@@ -1,0 +1,322 @@
+===== info version =====
+QEMU 4.0.0 monitor - type 'help' for more information
+(qemu) i[K[Din[K[D[Dinf[K[D[D[Dinfo[K[D[D[D[Dinfo [K[D[D[D[D[Dinfo v[K[D[D[D[D[D[Dinfo ve[K[D[D[D[D[D[D[Dinfo ver[K[D[D[D[D[D[D[D[Dinfo vers[K[D[D[D[D[D[D[D[D[Dinfo versi[K[D[D[D[D[D[D[D[D[D[Dinfo versio[K[D[D[D[D[D[D[D[D[D[D[Dinfo version[K
+4.0.01a14b02-dirty
+(qemu) 
+===== info qtree =====
+i[K[Din[K[D[Dinf[K[D[D[Dinfo[K[D[D[D[Dinfo [K[D[D[D[D[Dinfo q[K[D[D[D[D[D[Dinfo qt[K[D[D[D[D[D[D[Dinfo qtr[K[D[D[D[D[D[D[D[Dinfo qtre[K[D[D[D[D[D[D[D[D[Dinfo qtree[K
+bus: main-system-bus
+  type System
+  dev: xbox-pcihost, id ""
+    bus: pci.0
+      type PCI
+      dev: VGA, id ""
+        vgamem_mb = 16 (0x10)
+        mmio = true
+        qemu-extended-regs = true
+        edid = false
+        xres = 0 (0x0)
+        yres = 0 (0x0)
+        global-vmstate = false
+        addr = 07.0
+        romfile = ""
+        rombar = 1 (0x1)
+        multifunction = false
+        command_serr_enable = true
+        x-pcie-lnksta-dllla = true
+        x-pcie-extcap-init = true
+        class VGA controller, addr 00:07.0, pci id 1234:1111 (sub 1af4:1100)
+        bar 0: mem at 0xffffffffffffffff [0xfffffe]
+        bar 2: mem at 0xffffffffffffffff [0xffe]
+      dev: mcpx-aci, id ""
+        addr = 06.0
+        romfile = ""
+        rombar = 1 (0x1)
+        multifunction = false
+        command_serr_enable = true
+        x-pcie-lnksta-dllla = true
+        x-pcie-extcap-init = true
+        class Audio controller, addr 00:06.0, pci id 10de:01b1 (sub 1af4:1100)
+        bar 2: mem at 0xffffffffffffffff [0xffe]
+      dev: mcpx-apu, id ""
+        addr = 05.0
+        romfile = ""
+        rombar = 1 (0x1)
+        multifunction = false
+        command_serr_enable = true
+        x-pcie-lnksta-dllla = true
+        x-pcie-extcap-init = true
+        class Audio controller, addr 00:05.0, pci id 10de:01b0 (sub 1af4:1100)
+        bar 0: mem at 0xffffffffffffffff [0x7fffe]
+      dev: nvnet, id ""
+        mac = "52:54:00:12:34:56"
+        netdev = "hub0port0"
+        dump = ""
+        addr = 04.0
+        romfile = ""
+        rombar = 1 (0x1)
+        multifunction = false
+        command_serr_enable = true
+        x-pcie-lnksta-dllla = true
+        x-pcie-extcap-init = true
+        class Ethernet controller, addr 00:04.0, pci id 10de:01c3 (sub 1af4:1100)
+        bar 0: mem at 0xffffffffffffffff [0x3fe]
+        bar 1: i/o at 0xffffffffffffffff [0x6]
+      dev: pci-ohci, id ""
+        masterbus = ""
+        num-ports = 4 (0x4)
+        firstport = 0 (0x0)
+        addr = 02.0
+        romfile = ""
+        rombar = 1 (0x1)
+        multifunction = false
+        command_serr_enable = true
+        x-pcie-lnksta-dllla = true
+        x-pcie-extcap-init = true
+        class USB controller, addr 00:02.0, pci id 106b:003f (sub 1af4:1100)
+        bar 0: mem at 0xffffffffffffffff [0xfe]
+        bus: usb-bus.1
+          type usb-bus
+      dev: pci-ohci, id ""
+        masterbus = ""
+        num-ports = 4 (0x4)
+        firstport = 0 (0x0)
+        addr = 03.0
+        romfile = ""
+        rombar = 1 (0x1)
+        multifunction = false
+        command_serr_enable = true
+        x-pcie-lnksta-dllla = true
+        x-pcie-extcap-init = true
+        class USB controller, addr 00:03.0, pci id 106b:003f (sub 1af4:1100)
+        bar 0: mem at 0xffffffffffffffff [0xfe]
+        bus: usb-bus.0
+          type usb-bus
+      dev: piix3-ide, id ""
+        addr = 09.0
+        romfile = ""
+        rombar = 1 (0x1)
+        multifunction = false
+        command_serr_enable = true
+        x-pcie-lnksta-dllla = true
+        x-pcie-extcap-init = true
+        class IDE controller, addr 00:09.0, pci id 8086:7010 (sub 1af4:1100)
+        bar 4: i/o at 0xffffffffffffffff [0xe]
+        bus: ide.1
+          type IDE
+        bus: ide.0
+          type IDE
+          dev: ide-hd, id ""
+            drive = "ide0-hd0"
+            logical_block_size = 512 (0x200)
+            physical_block_size = 512 (0x200)
+            min_io_size = 0 (0x0)
+            opt_io_size = 0 (0x0)
+            discard_granularity = 512 (0x200)
+            write-cache = "auto"
+            share-rw = false
+            rerror = "auto"
+            werror = "auto"
+            ver = "2.5+"
+            wwn = 0 (0x0)
+            serial = "QM00001"
+            model = ""
+            cyls = 13107 (0x3333)
+            heads = 2 (0x2)
+            secs = 5 (0x5)
+            bios-chs-trans = "none"
+            rotation_rate = 0 (0x0)
+            unit = 0 (0x0)
+      dev: xbox-agp, id ""
+        addr = 1e.0
+        romfile = ""
+        rombar = 1 (0x1)
+        multifunction = false
+        command_serr_enable = true
+        x-pcie-lnksta-dllla = true
+        x-pcie-extcap-init = true
+        class PCI bridge, addr 00:1e.0, pci id 10de:01b7 (sub 0000:0000)
+        bus: pci.1
+          type PCI
+          dev: nv2a, id ""
+            addr = 00.0
+            romfile = ""
+            rombar = 1 (0x1)
+            multifunction = false
+            command_serr_enable = true
+            x-pcie-lnksta-dllla = true
+            x-pcie-extcap-init = true
+            class VGA controller, addr 00:00.0, pci id 10de:02a0 (sub 0000:0000)
+            bar 0: mem at 0xffffffffffffffff [0xfffffe]
+            bar 1: mem at 0xffffffffffffffff [0x7fffffe]
+      dev: xbox-smbus, id ""
+        addr = 01.1
+        romfile = ""
+        rombar = 1 (0x1)
+        multifunction = true
+        command_serr_enable = true
+        x-pcie-lnksta-dllla = true
+        x-pcie-extcap-init = true
+        class SMBus, addr 00:01.1, pci id 10de:01b4 (sub 1af4:1100)
+        bar 1: i/o at 0xffffffffffffffff [0x1e]
+        bus: i2c
+          type i2c-bus
+          dev: smbus-adm1032, id ""
+            address = 76 (0x4c)
+          dev: smbus-cx25871, id ""
+            address = 69 (0x45)
+          dev: smbus-xbox-smc, id ""
+            address = 16 (0x10)
+          dev: smbus-eeprom, id ""
+            address = 84 (0x54)
+      dev: xbox-lpc, id ""
+        addr = 01.0
+        romfile = ""
+        rombar = 1 (0x1)
+        multifunction = true
+        command_serr_enable = true
+        x-pcie-lnksta-dllla = true
+        x-pcie-extcap-init = true
+        class ISA bridge, addr 00:01.0, pci id 10de:01b2 (sub 1af4:1100)
+        bar 0: i/o at 0xffffffffffffffff [0xfe]
+        bus: isa.0
+          type ISA
+          dev: isa-pcspk, id ""
+            iobase = 97 (0x61)
+            migrate = true
+          dev: isa-pit, id ""
+            gpio-in "" 1
+            gpio-out "" 1
+            iobase = 64 (0x40)
+          dev: mc146818rtc, id ""
+            gpio-out "" 1
+            base_year = 0 (0x0)
+            lost_tick_policy = "discard"
+            isa irq 8
+          dev: isa-i8259, id ""
+            gpio-in "" 8
+            gpio-out "" 1
+            iobase = 160 (0xa0)
+            elcr_addr = 1233 (0x4d1)
+            elcr_mask = 222 (0xde)
+            master = false
+          dev: isa-i8259, id ""
+            gpio-in "" 8
+            gpio-out "" 1
+            iobase = 32 (0x20)
+            elcr_addr = 1232 (0x4d0)
+            elcr_mask = 248 (0xf8)
+            master = true
+      dev: xbox-pci, id ""
+        addr = 00.0
+        romfile = ""
+        rombar = 1 (0x1)
+        multifunction = true
+        command_serr_enable = true
+        x-pcie-lnksta-dllla = true
+        x-pcie-extcap-init = true
+        class Host bridge, addr 00:00.0, pci id 10de:02a5 (sub 1af4:1100)
+  dev: kvmvapic, id ""
+  dev: cfi.pflash01, id ""
+    drive = ""
+    num-blocks = 0 (0x0)
+    sector-length = 4096 (0x1000)
+    width = 1 (0x1)
+    device-width = 0 (0x0)
+    max-device-width = 0 (0x0)
+    big-endian = false
+    secure = false
+    id0 = 0 (0x0)
+    id1 = 0 (0x0)
+    id2 = 0 (0x0)
+    id3 = 0 (0x0)
+    name = "system.flash1"
+    old-multiple-chip-handling = false
+  dev: cfi.pflash01, id ""
+    drive = ""
+    num-blocks = 0 (0x0)
+    sector-length = 4096 (0x1000)
+    width = 1 (0x1)
+    device-width = 0 (0x0)
+    max-device-width = 0 (0x0)
+    big-endian = false
+    secure = false
+    id0 = 0 (0x0)
+    id1 = 0 (0x0)
+    id2 = 0 (0x0)
+    id3 = 0 (0x0)
+    name = "system.flash0"
+    old-multiple-chip-handling = false
+(qemu) 
+===== info pci =====
+i[K[Din[K[D[Dinf[K[D[D[Dinfo[K[D[D[D[Dinfo [K[D[D[D[D[Dinfo p[K[D[D[D[D[D[Dinfo pc[K[D[D[D[D[D[D[Dinfo pci[K
+  Bus  0, device   0, function 0:
+    Host bridge: PCI device 10de:02a5
+      PCI subsystem 1af4:1100
+      id ""
+  Bus  0, device   1, function 0:
+    ISA bridge: PCI device 10de:01b2
+      PCI subsystem 1af4:1100
+      BAR0: I/O at 0xffffffffffffffff [0x00fe].
+      id ""
+  Bus  0, device   1, function 1:
+    SMBus: PCI device 10de:01b4
+      PCI subsystem 1af4:1100
+      BAR1: I/O at 0xffffffffffffffff [0x001e].
+      id ""
+  Bus  0, device   2, function 0:
+    USB controller: PCI device 106b:003f
+      PCI subsystem 1af4:1100
+      IRQ 0.
+      BAR0: 32 bit memory at 0xffffffffffffffff [0x000000fe].
+      id ""
+  Bus  0, device   3, function 0:
+    USB controller: PCI device 106b:003f
+      PCI subsystem 1af4:1100
+      IRQ 0.
+      BAR0: 32 bit memory at 0xffffffffffffffff [0x000000fe].
+      id ""
+  Bus  0, device   4, function 0:
+    Ethernet controller: PCI device 10de:01c3
+      PCI subsystem 1af4:1100
+      IRQ 0.
+      BAR0: 32 bit memory at 0xffffffffffffffff [0x000003fe].
+      BAR1: I/O at 0xffffffffffffffff [0x0006].
+      id ""
+  Bus  0, device   5, function 0:
+    Audio controller: PCI device 10de:01b0
+      PCI subsystem 1af4:1100
+      IRQ 0.
+      BAR0: 32 bit memory at 0xffffffffffffffff [0x0007fffe].
+      id ""
+  Bus  0, device   6, function 0:
+    Audio controller: PCI device 10de:01b1
+      PCI subsystem 1af4:1100
+      IRQ 0.
+      BAR2: 32 bit memory at 0xffffffffffffffff [0x00000ffe].
+      id ""
+  Bus  0, device   7, function 0:
+    VGA controller: PCI device 1234:1111
+      PCI subsystem 1af4:1100
+      BAR0: 32 bit prefetchable memory at 0xffffffffffffffff [0x00fffffe].
+      BAR2: 32 bit memory at 0xffffffffffffffff [0x00000ffe].
+      id ""
+  Bus  0, device   9, function 0:
+    IDE controller: PCI device 8086:7010
+      PCI subsystem 1af4:1100
+      BAR4: I/O at 0xffffffffffffffff [0x000e].
+      id ""
+  Bus  0, device  30, function 0:
+    PCI bridge: PCI device 10de:01b7
+      BUS 0.
+      secondary bus 0.
+      subordinate bus 0.
+      IO range [0x0000, 0x0fff]
+      memory range [0x00000000, 0x000fffff]
+      prefetchable memory range [0x00000000, 0x000fffff]
+      id ""
+(qemu) 
+===== info vnc =====
+i[K[Din[K[D[Dinf[K[D[D[Dinfo[K[D[D[D[Dinfo [K[D[D[D[D[Dinfo v[K[D[D[D[D[D[Dinfo vn[K[D[D[D[D[D[D[Dinfo vnc[K
+None
+(qemu) 

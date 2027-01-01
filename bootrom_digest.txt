@@ -1,0 +1,289 @@
+0x0C1314: PIC12F629 rev %d
+0x0C1326: PICCODE
+0x0C1360: 2-8$7afEu3457NW2350sdjhfTaasDfj#dgketjuasfdgasfjdkGgkdg%dgKt&egJkgk
+0x0C13C0: pablo was here on a sunny summer day
+0x0C1400: flashWrite: src=%08X, off=%08X, n=%08X
+0x0C1440: Warning...writing to partial block.
+0x0C1480: off=%08X n=%X block=%d(%X-%X) blockOff=%X blockBytes=%X
+0x0C14B9: Error erasing block %d
+0x0C14E0: Error writing to address %08X
+0x0C1500: $PnPblk < flashBlockCnt()
+0x0C151A: flash_blocks.c
+0x0C1529: Assert failed at %s:%d (%s)
+0x0C16E0: Ring Timeout...
+0x0C1700: Ring Buffer Lockup in rb_reserve.
+0x0C1723: Reservation exceeded!
+0x0C1740: TAIL 0x%lx is not correctly aligned!
+0x0C1766: TAIL 0x%lx is in Dead Zone!
+0x0C1783: Intel Springdale/G Chipset
+0x0C179E: Intel 845G Chipset
+0x0C17B1: Intel 835 Chipset
+0x0C17C3: Intel 830M  Chipset
+0x0C17D7: Intel 855 Chipset
+0x0C1800: igd_driver_init failed to create context
+0x0C1840: igd_driver_init failed query_bridge()
+0x0C1880: igd_driver_init failed query_vga()
+0x0C18C0: Null context passed to igd_driver_config
+0x0C18EA: Config Bridge Failed
+0x0C1900: Config VGA failed
+0x0C1913: Init Modules Failed
+0x0C1940: Null context passed to igd_driver_save_restore().
+0x0C1973: Bridge device NOT found.
+0x0C198D: Error occured reading RID
+0x0C19A8: Error occured reading CAPREG
+0x0C19E0: Error occured reading CORECLK
+0x0C19FF: VGA device NOT found.
+0x0C1A16: Error occured reading MMADR
+0x0C1A33: Error occured reading GMADR
+0x0C1A50: Error, GTT mapping failure
+0x0C1A80: Ring Timeout...
+0x0C1AA0: Ring Buffer Lockup in rb_reserve.
+0x0C1AC3: Reservation exceeded!
+0x0C1AE0: TAIL 0x%lx is not correctly aligned!
+0x0C1B06: TAIL 0x%lx is in Dead Zone!
+0x0C1B23: rcs_dsp_init() failed.
+0x0C1B3B: pi_init() failed.
+0x0C1B60: Error, "%s" init_device failed = 0x%x
+0x0C1B87: Error, program_port error.
+0x0C1BA3: Timeout waiting for sync
+0x0C1BC0: Error, memory allocation failed.
+0x0C1BE2: Internal error.
+0x0C1C00: Error, passed memory is not enough to return modes.
+0x0C1C40: Error (usage), wrong parameters passed
+0x0C1C80: Error, display context allocation request failed
+0x0C1CB2: hDisplay is NULL.
+0x0C1CE0: Error, Empty display handle list passed.
+0x0C1D20: Error, no display handle passed.
+0x0C1D60: Error, number of displays != number of pt_infos.
+0x0C1DA0: Error, frame buffer validation failed.
+0x0C1DE0: Error, unable to get cursor resource
+0x0C1E20: Error, igd_gmm_alloc_surface, no memory 
+0x0C1E60: Error, pixel_format validation failed.
+0x0C1EA0: No memory for 1080 Transition
+0x0C1EC0: Error, rcs_dsp_update failed in 1080 transition.
+0x0C1F00: Error, invalid display handle.
+0x0C1F20: Error, Null fb_info or pt_info.
+0x0C1F60: Error, cannot find a matching mode.
+0x0C1F85: 1080 Transition Failed.
+0x0C1FA0: Error, rcs_dsp_update failed.
+0x0C1FC0: Error (usage), invalid display handle
+0x0C2000: Error (usage), no allocation type specified
+0x0C2040: Error (usage), can't specify NEW_PORT/NEW_PIPE w/o a valid display handle!
+0x0C208C: Unsuported PORT type request
+0x0C20AA: Return
+0x0C20C0: Error, invalid display handle
+0x0C20DF: pFbInfo/pPtInfo is NULL.
+0x0C2100: Flip requested before fb alloc (from igd_alter_display).
+0x0C2140: Flip requested on non-double buffered framebuffer
+0x0C2180: Error, PD set_power returned = 0x%x
+0x0C21C0: Error, Invalid power mode = 0x%x
+0x0C2200: Error, null display handle passed.
+0x0C2240: Error, paning cannot be done. fb, pt infos weren't set.
+0x0C2280: Currently this display is not enabled.
+0x0C22C0: Error, invalid offsets are passing frame buffer.
+0x0C2300: Invalid driver handle or hw_info.
+0x0C2340: Program Pipe called without timings!
+0x0C2380: No Phys pointer available for cursor
+0x0C23C0: Cursor not supported for this device
+0x0C2400: Ring Timeout...
+0x0C2420: Ring Buffer Lockup in rb_reserve.
+0x0C2443: Reservation exceeded!
+0x0C2460: TAIL 0x%lx is not correctly aligned!
+0x0C2486: TAIL 0x%lx is in Dead Zone!
+0x0C24C0: Ring Timeout...
+0x0C24E0: Ring Buffer Lockup in rb_reserve.
+0x0C2503: Reservation exceeded!
+0x0C2520: TAIL 0x%lx is not correctly aligned!
+0x0C2546: TAIL 0x%lx is in Dead Zone!
+0x0C2580: In igd_pwr_alter:-Device context is null
+0x0C25C0: In igd_pwr_alter:- Memory not allocated yet. Power Module Not Initialised
+0x0C2620: Ring Timeout...
+0x0C2640: Ring Buffer Lockup in rb_reserve.
+0x0C2663: Reservation exceeded!
+0x0C2680: TAIL 0x%lx is not correctly aligned!
+0x0C26A6: TAIL 0x%lx is in Dead Zone!
+0x0C26E0: Error, could not rb_reserve(4)
+0x0C2700: Error, detected ring buff lockup when checking sync
+0x0C2740: Error, No status struct passed in...
+0x0C2780: Error, No ring buffer allocated...
+0x0C27C0: IGD Miniport: igd_reg_com_read failed, operation not PID 
+0x0C2800: IGD Miniport: igd_reg_com_read failed, read flag not set 
+0x0C2840: Ring Timeout...
+0x0C2860: Ring Buffer Lockup in rb_reserve.
+0x0C2883: Reservation exceeded!
+0x0C28A0: TAIL 0x%lx is not correctly aligned!
+0x0C28C6: TAIL 0x%lx is in Dead Zone!
+0x0C2900: Null Driver Handle in igd_reset_alter
+0x0C2927: HARD RESET
+0x0C2933: SOFT RESET
+0x0C2940: Ring Timeout...
+0x0C2960: Ring Buffer Lockup in rb_reserve.
+0x0C2983: Reservation exceeded!
+0x0C29A0: TAIL 0x%lx is not correctly aligned!
+0x0C29C6: TAIL 0x%lx is in Dead Zone!
+0x0C2A00: Error, No matching pixel_format in plane.
+0x0C2A40: Error (usage), FB is smaller than req resolution
+0x0C2A80:           FB width  = %ld, matched width  = %ld
+0x0C2AC0:           FB height = %ld, matched height = %ld
+0x0C2B00: NULL Port info detected, returning
+0x0C2B24: Error, couldn't find a mode.
+0x0C2B60: Ring Timeout...
+0x0C2B80: Ring Buffer Lockup in rb_reserve.
+0x0C2BA3: Reservation exceeded!
+0x0C2BC0: TAIL 0x%lx is not correctly aligned!
+0x0C2BE6: TAIL 0x%lx is in Dead Zone!
+0x0C2C03: rb_reserve returned error.
+0x0C2C1F: rb_update returned error.
+0x0C2C40: Previoius vBlank has not occured
+0x0C2C80: Ring Timeout...
+0x0C2CA0: Ring Buffer Lockup in rb_reserve.
+0x0C2CC3: Reservation exceeded!
+0x0C2CE0: TAIL 0x%lx is not correctly aligned!
+0x0C2D06: TAIL 0x%lx is in Dead Zone!
+0x0C2D40: Unable to get memory for pi_context.
+0x0C2D80: Error, null pd_driver received.
+0x0C2DC0: pi_register: unknown display type = 0x%lx
+0x0C2E00: Error: Unable to allocate memory for callback context.
+0x0C2E38: Unable to initialize PD
+0x0C2EE0: Second ganged/RGBA port N/A or already allocated.
+0x0C2F20: port driver: get timing list error.
+0x0C2F60: Error: Null callback context passed.
+0x0C2FA0: Error: Null pd_driver in port entry.
+0x0C2FC6: Error: Unknown port type.
+0x0C2FE1: Error: Null pd_driver.
+0x0C3000: Error, PD set_power() returned: 0x%x
+0x0C3040: Error, PD set_mode returned: 0x%x
+0x0C3080: Error, Invalid power state: 0x%lx
+0x0C30C0: Error, PD set_power returned: 0x%x
+0x0C3100: No mult_port setting in RGBA port programming!
+0x0C3140: Ring Timeout...
+0x0C3160: Ring Buffer Lockup in rb_reserve.
+0x0C3183: Reservation exceeded!
+0x0C31A0: TAIL 0x%lx is not correctly aligned!
+0x0C31C6: TAIL 0x%lx is in Dead Zone!
+0x0C31E3: Error, Request for U/K RB
+0x0C3200: Error, Cannot support rings without HW status page
+0x0C3234: Error, Out of RB resources
+0x0C3260: Error, Bad size specified for ring buffer: 0x%x
+0x0C32A0: Error, Unable to allocate memory for ring buffer info
+0x0C32D7: Freeing unknown ring buffer.
+0x0C3300: Ring Timeout...
+0x0C3320: Ring Buffer Lockup in rb_reserve.
+0x0C3343: Reservation exceeded!
+0x0C3360: TAIL 0x%lx is not correctly aligned!
+0x0C3386: TAIL 0x%lx is in Dead Zone!
+0x0C33C0: Unable to allocate memory for vga memory
+0x0C3400: Trying to save mode state without restoring?
+0x0C3440: Trying to restore a NULL mode state
+0x0C3480: Trying to restore NULL VGA memory
+0x0C34C0: Ring Timeout...
+0x0C34E0: Ring Buffer Lockup in rb_reserve.
+0x0C3503: Reservation exceeded!
+0x0C3520: TAIL 0x%lx is not correctly aligned!
+0x0C3546: TAIL 0x%lx is in Dead Zone!
+0x0C3580: Invalid PCI device handle.
+0x0C359C: Out of PCI device handles!
+0x0C35C0: Ring Timeout...
+0x0C35E0: Ring Buffer Lockup in rb_reserve.
+0x0C3603: Reservation exceeded!
+0x0C3620: TAIL 0x%lx is not correctly aligned!
+0x0C3646: TAIL 0x%lx is in Dead Zone!
+0x0C3680: Error: Unable to allocate memory for port driver.
+0x0C36B3: Analog Port Driver
+0x0C36E0: Error: Received null callback.
+0x0C3700: Error: Received null context, cannot allocate a context.
+0x0C3740: Error: Unable to allocate memory for port driver context.
+0x0C3780: Ring Timeout...
+0x0C37A0: Ring Buffer Lockup in rb_reserve.
+0x0C37C3: Reservation exceeded!
+0x0C37E0: TAIL 0x%lx is not correctly aligned!
+0x0C3806: TAIL 0x%lx is in Dead Zone!
+0x0C3840: Could not calculate clock %ld, returning default.
+0x0C3880: Clock %ld could not be programmed
+0x0C38C0: Ring Timeout...
+0x0C38E0: Ring Buffer Lockup in rb_reserve.
+0x0C3903: Reservation exceeded!
+0x0C3920: TAIL 0x%lx is not correctly aligned!
+0x0C3946: TAIL 0x%lx is in Dead Zone!
+0x0C39A0: Error, could not allocate NORMAL priority ring buffer
+0x0C39E0: Error, could not allocate INTERRUPT prty ring buffer
+0x0C3A20: Error, could not allocate POWER priority ring buffer
+0x0C3A60: Unable to allocate requested pipe
+0x0C3AA0: Error, unable to allocate ring buffers
+0x0C3AE0: Error, internal error while freeing multi_port.
+0x0C3B20: ERROR (usage), No parent specified for NEW_PIPE/NEW_PORT!
+0x0C3B60: ERROR (usage), parent specified, for NEW_ALL!
+0x0C3BA0: ERROR (mem alloc), unable to allocate a display context
+0x0C3BD9: Unsupported Alloc type 0x%lx
+0x0C3C00: (alloc), unable to alloc port (port_type=0x%lx)
+0x0C3C40: (alloc), unable to alloc display plane.
+0x0C3C80: (alloc), unable to alloc pipe
+0x0C3C9F: End of display list reached!
+0x0C3CC0: Error, memory allocation for cursor_info failed.
+0x0C3D00: Error, invalid display passed.
+0x0C3D20: Critical error: both fb_info, pt_info were NULL.
+0x0C3D60: ERROR, unable to alloc a fb_info struct in pipe.
+0x0C3DA0: ERROR, unable to alloc a pt_info struct in pipe.
+0x0C3DE0: Cannot recover I2C error.
+0x0C3E00: Ring Timeout...
+0x0C3E20: Ring Buffer Lockup in rb_reserve.
+0x0C3E43: Reservation exceeded!
+0x0C3E60: TAIL 0x%lx is not correctly aligned!
+0x0C3E86: TAIL 0x%lx is in Dead Zone!
+0x0C3EC0: Could not alloc region for hw context
+0x0C3F00: Could not convert HW context to phys address
+0x0C3F2E: Could not initialize context
+0x0C3F4C: Timeout waiting for sync
+0x0C3F80: Error, Unable to obtain ring buffer pointer!
+0x0C3FC0: Could not allocate space on ring, possible lockup
+0x0C4000: Ring Timeout...
+0x0C4020: Ring Buffer Lockup in rb_reserve.
+0x0C4043: Reservation exceeded!
+0x0C4060: TAIL 0x%lx is not correctly aligned!
+0x0C4086: TAIL 0x%lx is in Dead Zone!
+0x0C40C0: Ring Timeout...
+0x0C40E0: Ring Buffer Lockup in rb_reserve.
+0x0C4103: Reservation exceeded!
+0x0C4120: TAIL 0x%lx is not correctly aligned!
+0x0C4146: TAIL 0x%lx is in Dead Zone!
+0x0C4180: Ring Timeout...
+0x0C41A0: Ring Buffer Lockup in rb_reserve.
+0x0C41C3: Reservation exceeded!
+0x0C41E0: TAIL 0x%lx is not correctly aligned!
+0x0C4206: TAIL 0x%lx is in Dead Zone!
+0x0C4223: addr: %p  !=  %8.8lx
+0x0C4240: CX25873 Port Driver
+0x0C4260: pdi.c:CX873_PD_INIT pd_register error: %i
+0x0C42A0: pdfopcl.c:PDFOpen Error: driver already open: only 1 device supported.
+0x0C4300: pdfopcl.c:PDFOpen Error: Received null callback.
+0x0C4340: pdfopcl.c:PDFOpen Error: Received null context, cannot allocate a context.
+0x0C43A0: pdfopcl.c:PDFOpen Error: Unable to allocate memory for port driver context.
+0x0C4400: pdfopcl.c:PDFOpen Error: device ID %i not supported
+0x0C4440: pdfopcl.c:PDFInitDevice device already inited; ignoring
+0x0C4480: pdfopcl.c:PDFClose Error: bad context
+0x0C44C0: pdfmode.c:doTVFormat unsupported TV format: %i
+0x0C4600: pdfattr.c:SetAttrs unknown attribute type %i
+0x0C462F: pdfattr.c:SetAttrs fails %i
+0x0C4660: pdfattr.c:AttrValFromIndex zero index
+0x0C46A0: pdfattr.c:AttrValFromIndex SCALE index too high %i
+0x0C46E0: pdfattr.c:AttrValFromIndex TV OUT index too high %i
+0x0C4720: pdfattr.c:AttrValFromIndex TV FORMAT index too high %i
+0x0C4760: pdfattr.c:AttrValFromIndex cannot handle this attribute ID (%i) as list
+0x0C47C0: pdfattr.c:fillAttrList unknown attribute type %i
+0x0C4800: pdfattr.c:fillCurrentValue unsupported attribute id: %i
+0x0C4880: pdfattr.c:setRangeAttr cannot handle this attribute as range: %i
+0x0C4920: pdfattr.c:setBoolAttr cannot handle this attribute as boolean: %i
+0x0C4980: pdfattr.c:setListAttr current index is 0
+0x0C49C0: pdfattr.c:setListAttr list value %i (%s) is not supported
+0x0C4A00: pdfattr.c:setListAttr cannot handle this attribute as list: %i
+0x0C4A40: pdfattr.c:setListAttr id %i: current index is too big %i>%i
+0x0C4A80: pdfattr.c:setTVOut invalid value: %i
+0x0C4AC0: pdfattr.c:setMacrovision unsupported TV standard: 0X%X
+0x0C4B00: pdfattr.c:numValues no value in %i list attribute
+0x0C4B40: pdfpower.c:PDFSetPower Error: Invalid power state received %i
+0x0C4B80: pdfsarest.c:PDFRestore error writing registers: %i
+0x0C4DE0: Error: No room in IRQ table to add entry for device %02x:%02x:%02x
+0x0C4E40: pciIsBridge(bus, dev, func)
+0x0C4E5C: pci_alloc.c
+0x0C4E68: Assert failed at %s:%d (%s)
+0x0C4EA0: Error: Link %d for PCI device %X:%X:%X exceeds maximum (%d)

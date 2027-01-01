@@ -1,0 +1,153 @@
+== Режим: shadow ==
+regen: USE_VGA=0 USE_VGAPATCH=0 USE_SHADOW=1
+== Патчи bios_patched.bin ==
+== Прогон: ./qemu-system-i386.exe,  МБ, gdb :1234, monitor :4446 ==
+isa_bios.bin: 131072 ������ (0xE0000..0xFFFFF �� BIOS)
+isa_bios.bin: 131072 ������ (0xE0000..0xFFFFF �� BIOS)
+isa_bios.bin: 131072 ������ (0xE0000..0xFFFFF �� BIOS)
+isa_bios.bin: 131072 ������ (0xE0000..0xFFFFF �� BIOS)
+dsp_init
+dsp_init
+== Гостю 12 секунд дойти до графики ==
+== Впрыск кузнеца: VGA QEMU показывает framebuffer CE ==
+����� �������, ��� 12 ������ �� �������...
+i[K[Din[K[D[Dinf[K[D[D[Dinfo[K[D[D[D[Dinfo [K[D[D[D[D[Dinfo r[K[D[D[D[D[D[Dinfo ro[K[D[D[D[D[D[D[Dinfo rom[K[D[D[D[D[D[D[D[Dinfo roms[K
+
+addr=00000000000e0000 size=0x020000 mem=ram name="isa_bios.bin"
+
+addr=00000000ffe00000 size=0x100000 mem=rom name="xbox.bios"
+
+(qemu) 
+i[K[Din[K[D[Dinf[K[D[D[Dinfo[K[D[D[D[Dinfo [K[D[D[D[D[Dinfo r[K[D[D[D[D[D[Dinfo re[K[D[D[D[D[D[D[Dinfo reg[K[D[D[D[D[D[D[D[Dinfo regi[K[D[D[D[D[D[D[D[D[Dinfo regis[K[D[D[D[D[D[D[D[D[D[Dinfo regist[K[D[D[D[D[D[D[D[D[D[D[Dinfo registe[K[D[D[D[D[D[D[D[D[D[D[D[Dinfo register[K[D[D[D[D[D[D[D[D[D[D[D[D[Dinfo registers[K
+
+EAX=000000ff EBX=000003fd ECX=008d5fd8 EDX=000003fd
+
+ESI=00000000 EDI=008eac80 EBP=0009fdb2 ESP=0009fcb4
+
+EIP=00829e8d EFL=00000246 [---Z-P-] CPL=0 II=0 A20=1 SMM=0 HLT=0
+
+ES =0010 00000000 ffffffff 00cf9300 DPL=0 DS   [-WA]
+
+CS =0008 00000000 ffffffff 00cf9b00 DPL=0 CS32 [-RA]
+
+SS =0010 00000000 ffffffff 00cf9300 DPL=0 DS   [-WA]
+
+DS =0010 00000000 ffffffff 00cf9300 DPL=0 DS   [-WA]
+
+FS =0010 00000000 ffffffff 00cf9300 DPL=0 DS   [-WA]
+
+GS =0010 00000000 ffffffff 00cf9300 DPL=0 DS   [-WA]
+
+LDT=0000 00000000 0000ffff 00008200 DPL=0 LDT
+
+TR =0000 00000000 0000ffff 00008b00 DPL=0 TSS32-busy
+
+GDT=     000f3062 00000028
+
+IDT=     008e22e0 00000480
+
+CR0=00000011 CR2=00000000 CR3=00000000 CR4=00000000
+
+DR0=00000000 DR1=00000000 DR2=00000000 DR3=00000000 
+
+DR6=ffff0ff0 DR7=00000400
+
+EFER=0000000000000000
+
+FCW=037f FSW=0000 [ST=0] FTW=00 MXCSR=00001f80
+
+FPR0=0000000000000000 0000 FPR1=0000000000000000 0000
+
+FPR2=0000000000000001 0000 FPR3=00000000000f3e88 0000
+
+FPR4=00000000000f1010 0000 FPR5=00000000000f3350 0000
+
+FPR6=8400000000000000 4005 FPR7=a500000000000000 4007
+
+XMM00=00000000000000000000000000000000 XMM01=00000000000000000000000000000000
+
+XMM02=00000000000000000000000000000000 XMM03=00000000000000000000000000000000
+
+XMM04=00000000000000000000000000000000 XMM05=00000000000000000000000000000000
+
+XMM06=00000000000000000000000000000000 XMM07=00000000000000000000000000000000
+
+(qemu) 
+--- ��� �� 0x00009f0d ---
+x[K[Dxp[K[D[Dxp [K[D[D[Dxp /[K[D[D[D[Dxp /1[K[D[D[D[D[Dxp /16[K[D[D[D[D[D[Dxp /16w[K[D[D[D[D[D[D[Dxp /16wx[K[D[D[D[D[D[D[D[Dxp /16wx [K[D[D[D[D[D[D[D[D[Dxp /16wx 0[K[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x[K[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x9[K[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x9f[K[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x9f0[K[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x9f0d[K
+
+0000000000009f0d: 0x00000000 0x00000000 0x00000000 0x00000000
+
+0000000000009f1d: 0x00000000 0x00000000 0x00000000 0x00000000
+
+0000000000009f2d: 0x00000000 0x00000000 0x00000000 0x00000000
+
+0000000000009f3d: 0x00000000 0x00000000 0x00000000 0x00000000
+
+(qemu) 
+--- ��� �� 0x00829e8d ---
+x[K[Dxp[K[D[Dxp [K[D[D[Dxp /[K[D[D[D[Dxp /1[K[D[D[D[D[Dxp /16[K[D[D[D[D[D[Dxp /16w[K[D[D[D[D[D[D[Dxp /16wx[K[D[D[D[D[D[D[D[Dxp /16wx [K[D[D[D[D[D[D[D[D[Dxp /16wx 0[K[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x[K[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x8[K[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x82[K[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829[K[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829e[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829e8[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829e8d[K
+
+0000000000829e8d: 0x83c0b60f 0x835b20c4 0x83c318c4 0x8b5318ec
+
+0000000000829e9d: 0x8324245c 0xb60ff8c4 0x50302444 0x0ff4c483
+
+0000000000829ead: 0x382444bf 0xff9de850 0xc483ffff 0x031c8d10
+
+0000000000829ebd: 0x53dbb70f 0xffed9ee8 0x10c483ff 0x18c4835b
+
+(qemu) 
+--- ��� �� 0x00829f0d ---
+x[K[Dxp[K[D[Dxp [K[D[D[Dxp /[K[D[D[D[Dxp /1[K[D[D[D[D[Dxp /16[K[D[D[D[D[D[Dxp /16w[K[D[D[D[D[D[D[Dxp /16wx[K[D[D[D[D[D[D[D[Dxp /16wx [K[D[D[D[D[D[D[D[D[Dxp /16wx 0[K[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x[K[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x8[K[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x82[K[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829[K[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829f[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829f0[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829f0d[K
+
+0000000000829f0d: 0x20c483ff 0x835f5e5b 0x83c310c4 0x565720ec
+
+0000000000829f1d: 0x247c8b53 0x245c8a34 0xf8c48338 0x74bf0f57
+
+0000000000829f2d: 0xe8563c24 0xffffff33 0xd888c288 0xd020d0f6
+
+0000000000829f3d: 0x0ff8c483 0x8350c0b6 0xe856f4c4 0xffffff07
+
+(qemu) 
+����� ������� �������
+== Живые кадры из framebuffer гостя ==
+���� live_000.bmp
+���� live_001.bmp
+���� live_002.bmp
+���� live_003.bmp
+���� live_004.bmp
+���� live_005.bmp
+���� live_006.bmp
+���� live_007.bmp
+���� live_008.bmp
+���� live_009.bmp
+���� live_010.bmp
+���� live_011.bmp
+���� RAM ����
+== Кадры в BMP ==
+screen.ppm  (640x480)  ->  screen.bmp
+screen1.ppm  (640x480)  ->  screen1.bmp
+screen2.ppm  (640x480)  ->  screen2.bmp
+screen3.ppm  (640x480)  ->  screen3.bmp
+screen4.ppm  (640x480)  ->  screen4.bmp
+screen5.ppm  (640x480)  ->  screen5.bmp
+screen6.ppm  (640x480)  ->  screen6.bmp
+screen7.ppm  (640x480)  ->  screen7.bmp
+== ОТЧЁТ ==
+-- POST/регистры: смотри qemu.log (хвост), EIP и POST-коды в выводе paint2/snap
+-- Сериал (serial.txt):
+
+-- Сериальный лог гостя (serial2.txt):
+
+-- Незакрытый je в qemu.log:
+   ��������� je: 0x00829f89
+-- ��������� ���:
+  ./tv2run.sh patch 0x00829f89 EB
+����� � ����: 0
+���-6 ������������ ��������:
+������� ������� ��� � ������� �� �������
+�������� full_565.bmp
+��������� �� ������ ����� (�������, ��������):
+������ � RAM ��� � ����� � ���� ������� �� �������
+
+== STDERR ==

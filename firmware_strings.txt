@@ -1,0 +1,1835 @@
+0x0009B8: Brightness
+0x0009F8: Contrast
+0x000A38: Flicker Filter
+0x000A78: Saturation
+0x000AF8: Text Filter
+0x000B38: Macrovision
+0x000B78: Overscan ratio
+0x000BF8: Standard
+0x000C78: Zero overscan
+0x000CB8: TV Format
+0x000CF8: NTSC-M
+0x000D38: NTSC-M-J
+0x000D78: NTSC-4.33
+0x000DB8: TV Output
+0x000DF8: Composite and S-Video
+0x000E38: Composite only
+0x000E78: S-Video only
+0x000EB8: Component only
+0x001459: D$ 9D$
+0x001AB2: \$@SUh
+0x001C0C: D$(Ph 
+0x001D2E: D$(PUh
+0x002ED0: D$'Pje
+0x003088: t$$Vjr
+0x0031F8: \$4Sjw
+0x0032B1: \$$Sjg
+0x003384: \$$SjU
+0x003449: \$$SjH
+0x0035B4: \$'Sjf
+0x003718: \$3Sjp
+0x003773: D$#Pje
+0x0037AD: D$"Pjq
+0x0039B0: |$,WjN
+0x004532: D$'Pjp
+0x004543: \$,SjX
+0x004BCC: T$XRh !
+0x004C9C: D$<Ph`!
+0x004FA7: QPRSVh`"
+0x0052E1: D$8PWh`$
+0x00532E: D$8PWh
+0x005782: D$QPhi'
+0x005797: D$VPhx'
+0x005B5A: VRPh@+
+0x005C50: D$ [^_]
+0x005CC2: D$0PSh
+0x005DC5: t$0VWS
+0x005DF1:  9D$$t
+0x006415: D$ PSU
+0x00642F: D$ PSU
+0x0069E9: D$<9D$8rh
+0x0069FB: T$89T$
+0x006A51: D$89D$
+0x006ABE: .sndu{
+0x007168: 9t$,s)9|$ s#
+0x0071DD: u!RQSV
+0x00721D: ;l$<sx
+0x0074B6: ;t$ r2
+0x0074C0: D$$PWU
+0x0074D0: ;\$ u_
+0x007B1F: D$ PUS
+0x007B34: D$ PUj6
+0x007B71: D$ PUS
+0x007F2C: D$,Pj3
+0x007F91: D$,Pj:
+0x007FD8: T$,Rj;
+0x008038: D$,PRj
+0x008335: t$,Vj6
+0x008959:  ;\$ uV
+0x008C25: ;D$ s;f
+0x008CB1: ;D$ s2
+0x008CBC: D$2PVU
+0x008E90: fGf;|$*
+0x008F86: fGf;|$(
+0x008FA7: D$'[^_]
+0x00915F: D$4PWS
+0x009CF9: D$49D$
+0x00A639: D$H)L$H
+0x00A75B: \$ +\$
+0x00A835: D$HPSU
+0x00A87B: D$DG;|$
+0x00AAC1: T$LRWP
+0x00B582: D$$;|$ s
+0x00B5AA: D$$[^_]
+0x00B672: D$,PWSV
+0x00BC4B: T$Hf;B
+0x00BDC2: 9l$,}|
+0x00DBB0: T$$RSW
+0x00E198: t[< tW
+0x00E8DC: 9D$0}0
+0x00E916: 9D$(u*
+0x00E920: 9D$,u 
+0x00ED0F: RPSWVQ
+0x00F513: D$ Ph4-
+0x010F97: ;\$8}<
+0x010FD2: C;\$8|
+0x011042: ;\$8}>
+0x01107F: C;\$8|
+0x011540: fCf;\$
+0x011617: D$,f9D$(sa
+0x01162F: T$.f9T$*s/
+0x01165E: D$.f9D$*r
+0x011678: T$,f9T$(r
+0x0118D7: T$,f9T$&sn
+0x0118E8: f;|$.sF
+0x011929: D$ fGf;|$.r
+0x011945: D$,f9D$&r
+0x0119DC: D$(PVS
+0x0131DD: D$$[^_]
+0x013268: D$4Ph #
+0x0132B4: D$0Ph #
+0x0132DD: D$0Ph #
+0x013312: D$4Ph #
+0x0136BB: D$XPhL.
+0x0139B0: D$$Phe.
+0x014382: B;T$,|
+0x0144FA: EB;T$,
+0x014B2C: j<UWVS
+0x014B68: u29|$ u,9l$$u&
+0x01559E: D$(Pj`
+0x015BBC: CH;\$$},
+0x015FF6: E Phc2
+0x01633D: |$#Wja
+0x016A42: t$4SVW
+0x016D72: +D$0PSU
+0x017019: t#f;t$&t
+0x0170F8: |$\EDBGu3
+0x01731B: \$'SjG
+0x0174ED: \$'SjG
+0x01760D: \$'SjG
+0x017806: \$'Sje
+0x01880B: |$ Whi4
+0x018859: t$,Phi4
+0x0188D4: D$ Php4
+0x018CB8: t$phj5
+0x01A66D:  9D$ t
+0x01A6E9:  9D$ t
+0x01A822: D$,PjVS
+0x01A87F: D$,PjV
+0x01AD49: D$3PVW
+0x01B1A5: D$0PUV
+0x01B25F: D$ PjV
+0x01B340: |$$WjW
+0x01B361: t$ VjY
+0x01B920: ;|$8}S
+0x01CAC4: WSQRPh
+0x01D1C4: \$8+\$
+0x01D1E5: \$H+\$(
+0x01DAD4: FCG;|$(}
+0x01E622: f)D$*f)D$(
+0x020192: ,UWVS1
+0x020FB0: SPRQhK<
+0x02148A: ~0Vhy:
+0x022245: t%Phy:
+0x022B58: FB;T$$}
+0x023015: 9D$<uDf
+0x0232DE: |$,+|$(
+0x02342F: D$#[^_]
+0x023E8A: ,UWVSj
+0x023FB7: D$8PhX>
+0x02531C: \$$SWV
+0x025BFD: t$(VSU
+0x025E18: l$8UPS
+0x026446: \$(SPh
+0x02662A:  ;t$Ht
+0x027E49: D$LPjx
+0x027ED4: \$$SjB
+0x02806E: A09D$\u
+0x028478: t$$9t$ t_
+0x029879: ;\$(}h
+0x0298E0: C;\$(|
+0x029BB6: D$49D$
+0x029BD8: D$49D$
+0x029BF9: t$49t$
+0x02A4EA: D$ PVj
+0x02ABEE: D$(Pj.
+0x02AF33: D$'Pjp
+0x02C2FF: D$'Pjs
+0x02C5E2: ,UWVS1
+0x02D5A5: <Qt'<`t#
+0x02F118: D$(PUh
+0x02F161: D$(PUh
+0x02F61A: |$ 7u+
+0x03067E: ;|$(}I
+0x030691: ;t$$}/
+0x0306BF: F;t$$|
+0x0306C6: G;|$(|
+0x0310DD: D$DPVSWUh
+0x0311ED: D$#PVhN
+0x031211: D$0PjA
+0x0324B1: D$4Ph 
+0x033143: ;t$ sP
+0x033150: D$(PUW
+0x033191:  F;t$ r
+0x033597: D$'Ph 
+0x033866: D$'Ph?
+0x0338CA: D$'Ph`
+0x033D8D: t$ Vh}
+0x033E05: D$ Pha
+0x034CFD: V,+T$$
+0x034EEF: N,9L$$u%
+0x034F61: N,+L$$
+0x034F6C: N,9L$$u 
+0x034FB1: \$(;\$ v
+0x034FD2: \$<)\$8
+0x034FDA: \$4)\$0
+0x03554D: N,+L$$
+0x035597: F0;D$$
+0x035D80: L$ ;U,u
+0x036B71: \$T9\$Ps
+0x036BA1: t$\9t$Pv
+0x036BBF: d$@;\$\s
+0x036CBB: t$<9T$T
+0x036D11: T$49T$T
+0x036D4B: D$<)\$<
+0x036D53: T$P9T$<v
+0x036D61: \$T+\$D
+0x036D78: v*J+T$`
+0x036D84: L$ ;\$<s
+0x036D92: C;\$<s
+0x036E20: L$4+L$P
+0x036E62: D$49D$T
+0x036E70: D$T*D$D
+0x036EF7: L$T+L$D
+0x036F62: D$P)D$D
+0x036F95: D$\9D$T
+0x037245: w(9G4u
+0x0372BB: D$([^_]
+0x03915F: f#^@tWf
+0x03AF03: B(9B\u
+0x03B079: f#^8t]f
+0x03B5F8: ARf9C t
+0x03BF7F: t$8)t$8
+0x03C1A5: D$,PUV
+0x03C1C0: D$,PUj
+0x03CF53: D$.f9\$.v
+0x03D073:  f;F$s
+0x03D159: f)l$>1
+0x03D1AD: T$.f)T$
+0x03D3E3: C"f;C&s
+0x03D521: E(f)E,
+0x03D5EF: {(+|$,
+0x03D665: s(f)s,
+0x03D798: D$$PVU
+0x03E4CB: D$DPVS
+0x03E53B: D$DPVS
+0x03E592: D$4PVS
+0x03EAC6: t'9|$<u
+0x03EB18: L$8f9A
+0x03EB95: L$,f9A
+0x03ECE9: L$8f9A
+0x03ED05: f;D$4tf
+0x03ED14: ;|$(uX
+0x04041F: D$ PVhf
+0x040BD1: ^w,w%1>
+0x040D73: -Qr}At
+0x041232: lP[Gf(s
+0x0412E2: OxmW` 
+0x04191E: x@ECECu
+0x04284F: D$ Phh"
+0x043463: t$ hdC
+0x044BCB: D$8PhhA
+0x044C7B: D$(PhhA
+0x044E60: D$0Ph@B
+0x044F13: D$ Ph@B
+0x0452BB: D$4)D$<;u
+0x0454CF: ;D$\ws
+0x0456D1: D$4PVS
+0x0457F2:  ;\$0s
+0x045BD4: D$$PWV
+0x045C81: D$$PUV
+0x045E6C: D$ PWV
+0x046253: D$4)D$<;u
+0x04630A: D$pPRU
+0x046328: ;D$LwR
+0x046643: t&;D$Dv
+0x0475F5: t$xVSW
+0x0477EA: D$(@;D$ ~
+0x047BB1: F;t$0}x
+0x047E26: ;\$HtQ
+0x047F4C: D$HPUW
+0x048994: D$(PSRV
+0x048AF4: D$<PVU
+0x0491EA: D$$PWV
+0x04925C: L$$QWV
+0x049661: ;l$<}x
+0x0496D8: E;l$<|
+0x0498D4: D$TPSV
+0x04A8D7: D$$9D$
+0x04B637: ;\$0rC
+0x04C899: D$898}
+0x04CD44: 9T$$~+
+0x04CE16: D$@PWU
+0x04D027: \$$9;} 
+0x04D10B: \$$93} 
+0x04DFBC: \$4)\$8
+0x04EC8B: D$0PRS
+0x05132D: h3333jZj
+0x0513E8: j0j0hY
+0x0513F9: j0j0h^
+0x05141E: j0j0h_
+0x051488: j0j0h^
+0x0514AD: j0j0h_
+0x0514E8: j0j0hY
+0x051538: j j0hY
+0x051549: j j0h^
+0x05156E: j j0h_
+0x0515D8: j j0h^
+0x0515FD: j j0h_
+0x051638: j j0hY
+0x05172F: PjpjRj
+0x053F86: PRQSVW
+0x054F24: F,Pj<S
+0x05CBB6: BTF;s$
+0x05FDEB: A 9B u,
+0x05FDF3: A$9B$u$
+0x05FDFB: A(9B(u
+0x05FE03: A,9B,u
+0x05FE0B: A09B0u
+0x0607E1: +P0Rj0
+0x060DC6: 8efast
+0x060EC4: :haeyt
+0x062004: 0j$SVW
+0x062027: Pj$SVW
+0x062DF7: UUUUuR=UUUUuKA
+0x062E09: UUUUu@=UUUUu9A
+0x062E1B: UUUUu.=UUUUu'A
+0x062E33: =UUUUu
+0x062E65: logs/chares
+0x062E81: bootrom/gollum_rita
+0x062E95: bootrom/gollum_rm4100
+0x062EAB: server name too long
+0x062EC1: server '%s' name '%s'
+0x062ED8: load new bootrom from '%s'
+0x062F03: ************          No ethernet cable detected
+0x062F37: Waiting for DHCP
+0x062F49: Cannot access ethernet
+0x062F83: ************          couldn't load MD5 sum %s from %s
+0x062FBD: MD5 is '%s'
+0x062FE3: ************          couldn't load ROM image %s from %s
+0x063020: MD5 calc = '%s' loaded = '%s'
+0x06303F: Is Signed
+0x063063: ************          Downloaded ROM is not authorized, rebooting
+0x0630A8: Flash FWH from %08X to %08X
+0x0630E3: ************          couldn't flash ROM
+0x063120: Flashed new rom, rebooting...
+0x063143: ************          MD5 did not match
+0x063180: jamesbond.northamerica.corp.microsoft.com
+0x0631B4: POST error: %d
+0x0631CE: SPLASH
+0x063200: Loading service app from http://%s/%s
+0x063227: msntvtest/DIAG.BIN
+0x06323A: 192.168.0.1
+0x06324C: http://
+0x063274: DEFMPN
+0x06327C: DEFBPN
+0x063283: DEFHOST
+0x06328B: CRSHLOG
+0x063293: DEFPART
+0x06329B: BOOTROM.DAT
+0x0632AC: THECLUT
+0x0632B4: DDA%s%08XM
+0x0632BF: EXPIRED
+0x0632C7: %s BOGUS (0x%08X)
+0x0632E0: %s (0x%08X) %2d/%2d/%4d %02d:%02d:%02d
+0x063323: %02d/%02d/%4d %02d:%02d:%02d
+0x063345: Start connection log
+0x06335C: End connection log
+0x063378: <%s>%s</%s>
+0x063385: <%s>%u</%s>
+0x063397: %02X-%02X-%02X-%02X-%02X-%02X
+0x0633BB: BoxType
+0x0633C3: BoxVersion
+0x0633CE: SerialNumber
+0x0633DB: %u.%u.%u
+0x0633E4: ClientVersion
+0x0633F8: BootClientVersion
+0x06340A: ProcessorMake
+0x063420: Family: %d-%d Model: %d-%d Stepping: %d
+0x063460: Family: %d Model: %d Stepping: %d
+0x063482: ProcessorModel
+0x063491: ProcessorSpeed
+0x0634A0: ROMSize
+0x0634A8: RAMSize
+0x0634B0: FlashSize
+0x0634BA: FlashVersion
+0x0634C7: ModemMake
+0x0634D1: ModemModel
+0x0634DC: </Box>
+0x0634E4: PLBDZRHUEVSXNWYMKITGhtpbgdsuconsole
+0x063512: Log sent to: %s
+0x063522: MSNTV Bootrom log - BoxID: %s
+0x063540: Bootrom %d.%d
+0x063560: MACID: %02x-%02x-%02x-%02x-%02x-%02x
+0x063585: Our IP address: %s
+0x063598: Our net mask: %s
+0x0635A9: Gateway: %s
+0x0635B5: Primary DNS: %s
+0x0635C5: Secondary DNS: %s
+0x0635D7: Server hash value: %s
+0x0635ED: Main phone number: %s
+0x063603: HTTP port: %d
+0x063620: ROM data from 0x%08x to 0x%08x.
+0x063640: ROM MD5: %s crc %u
+0x063660: DRAM Heap from 0x%08x to 0x%08x.
+0x0636A0: Frame buffer at 0x%08x (%d x %d) stride = %d
+0x0636CD: RTC time
+0x0636D6: Clock not set
+0x0636E4: Bootrom preference data
+0x0636FD: Prefs '%c' is %d bytes
+0x063715: Version: '%d'
+0x063724: Build: '%u'
+0x063731: Locale: '%c'
+0x06373F: Boot: '%s'
+0x06374B: Server URL: '%s'
+0x06375D: Server Hash: '%s'
+0x063770: HTTP force update: '%s'
+0x063789: HTTP sub path: '%s'
+0x06379E: Bootrom server: '%s'
+0x0637B4: Cred : '%s' '%s'
+0x0637C6: SW CC: '%s'
+0x0637D3: HW CC: '%s'
+0x0637E0: Last app booted: '%d'
+0x0637F7: Last Power on
+0x063806: Last Power off
+0x063821: DNS, primary: '%s' , secondary: '%s'
+0x063847: DHCP enabled. Gateway: '%s'
+0x063864: DHCP disabled. Gateway: '%s'
+0x0638A1: Box fixed IP address: '%s', subnet mask: '%s'
+0x0638D7: Audible dialing: %s
+0x0638F7: Dial method %s , speed %d
+0x063912: Wait for dial tone: %s
+0x06392A: Prefix : '%s'
+0x063939: Override number : '%s'
+0x063961: Made %d calls to main %d connected.
+0x0639A1: Made %d calls to backup %d connected.
+0x0639E1: Made %d calls to override %d connected.
+0x063A0A: Last update time %u
+0x063A1F: Next allowed update time %u
+0x063A3C: Hold off period %d
+0x063A50: Hours in service: %d
+0x063A81: First put in service (m/d/y): %02d/%02d/%04d
+0x063AC1: Prefs file created (m/d/y): %02d/%02d/%04d %02d:%02d
+0x063B01: MAC ID %02X-%02X-%02X-%02X-%02X-%02X
+0x063B27: Server address %s
+0x063B3A: Plain HTTP mode = %d
+0x063B61: Update reboot loop test enabled = %d
+0x063BA1: Application power on state = %d
+0x063BE1: Invalid pref code '%c' size %d
+0x063C00: End of Prefs file dump
+0x063C17: BOOTLOG.TXT
+0x063C40: Log file too big %d, deleteing
+0x063C5F: No log file
+0x063C6B: PIC %d
+0x063C72: Modem info %d: %s
+0x063C84: CF size %d M
+0x063CA0: Flash formatted with %d partitions, boot partition size is %d,000,000B
+0x063D00: Have valid application build %u.%u.%u
+0x063D27: Application name is '%s'
+0x063D40: Have no valid application
+0x063D60: Part %d has %dK avail, %dK used
+0x063D80: End of part list.
+0x063D92: Flash is not formatted.
+0x063DB8: logs/logs
+0x063DC7: _log.txt
+0x063DD0: RM4100
+0x063DDC: %s/%s_%0d_%s%s
+0x063E06: %04u %04u %04u %04u %04u
+0x063E1F: %04u%04u%04u%04u%04u
+0x063E34: garbage
+0x063E44: ScDNSA
+0x063E60: ethernet
+0x063E80: FlushFATFile
+0x063E8D: DeleteFATFile
+0x063E9B: ANDURIL    
+0x063EA9: .          
+0x063EB5: ..         
+0x063EC1: WriteDirectory
+0x063EDC: ANDURIL%d
+0x063EF4: BOOT.PRF
+0x063F20: %-64s %c %10d attr: %02X (sc 0x%04X) [%11s]
+0x063F4C: SetActivePartition
+0x063F64: BOOT.PRF
+0x063F6D: BOOTPRF.BAK
+0x063F98: PART_%d.TXT
+0x063FA4: Created on %d/%d/%d %d:%02d
+0x063FD0: WriteSectors
+0x063FDD: WriteSector
+0x064000: HTTP/1.1
+0x06400C: Content-Length
+0x06401B: Location
+0x06402A: Connection: Keep-Alive
+0x064041: X-MSNTV-Boot-Version: %d
+0x06405A: X-MSNTV-Boot-Client: %08X
+0x064074: http://%s/%s
+0x064081: dr.sync
+0x064089: &test=1
+0x064091: &hash='%s'
+0x06409C: http://%s/%s%s?file=%s%s
+0x0640B5: msntvtest/
+0x0640C0: msntv/
+0x0640C7: http://%s/%s%s/%s
+0x0640D9: http://%s/%s%s
+0x0640EC: %s HTTP://%s%s %s
+0x0640FF: Host: %s
+0x06410F: X-MSNTV-Session-ID
+0x064127: http://
+0x06413F: HTTPSW
+0x064160: Content-Type: text/plain;charset="US-ASCII"
+0x06418C: %s: %d
+0x0641AD: HTTPRG
+0x0641B4: RANGE: bytes=%d-
+0x064220: RRBSRRYBXRNRCRRDRXBRRMRBCRSBRZBRRCRRXRNRYRRSRRCRNRBRRNRXRRBSR
+0x06425E: X-MSNTV-Boot-ID: %s
+0x064284: Reserved
+0x064291: IO/APIC
+0x064299: Proc/APIC
+0x0642C0: block: 0x%08X to 0x%08X (%10dK) type:
+0x0642F0: Mem size is %dM type is %d
+0x064320: %d memory segments of %d possible
+0x064360: B000FF
+0x064367: MSNTV_SIGNATURE
+0x064378: 123456789012345
+0x0643A0: Setting EDBG to use external card at 0x%08x irq %d type %d
+0x0643E0: *** No Ethernet card available for debugger, booting without EDBG
+0x06442A: Loop Mode Success
+0x06443C: BOOT.SIG
+0x064445: %c%c%c%c%s
+0x064461: RM4100
+0x06446D: NK.BIN
+0x064474: TBOOT.SIG
+0x064484: bad opcode
+0x06448F: wrong block
+0x06449B: bad packet
+0x0644A6: EBOOT.SIG
+0x0645E8: BOOT.SIG
+0x0645F1: 192.168.0.1
+0x064629: MODEMS
+0x064630: MODEMV
+0x064640: ATE0V0W2S38=0S30=18L3&D2&Q5&K3
+0x06465F: S6=10X4
+0x064667: S6=4X3
+0x064685: ATM1L2
+0x0646A7: ATDW@!
+0x0646B4: ATZ0E0V0
+0x0646BD: ATE0V0
+0x0646D8: AT-STE=7
+0x0646E1: AT-TRV
+0x064700: AT+MS=V34,1,300,24000,9600,33600
+0x064721: AT-STE=1
+0x064732: ATD%c%s,%s
+0x06473E: ATD%c%s
+0x064750: Starting modem test
+0x064765: ATE0V1
+0x064780: Can't get response from modem
+0x06479F: Starting modem loopback test
+0x0647BD: No response from modem
+0x0647E0: Loopback test failed to prep %d
+0x064820: Loopback test failed to connect %d
+0x064860: Loopback connected response %d
+0x064880: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+0x06489B: Loopback test failed
+0x0648C0: Loopback test failed, no response
+0x064900: Loopback test failed, sent 0x%02X got back 0x%02X
+0x064940: Loopback test completed succesfully
+0x064965: ATS86=?
+0x06496D: ATS86=21
+0x064980: Copyright (C) Microsoft Corporation, 2004.  All Rights Reserved. Unauthorized duplication prohibited.
+0x0649E6: BOOT.PRF
+0x0649EF: BOOTPRF.BAK
+0x0649FB: BOOTLOG.TXT
+0x064A11: BOOTARC.PRF
+0x064A1D: HAN_FCR
+0x064A25: HAN_DCR
+0x064A2D: HAN_FAC
+0x064A35: HAN_DEV
+0x064A3D: HAN_REL
+0x064A4A: gollum
+0x064A51: smeagol
+0x064A59: @#,/?&=+$:;"'
+0x064A67: syncserver/
+0x064A84: %-d.%-d.%-d.%-d
+0x064A94: %-d.%-d.%-d.%-d:%-d
+0x064ACB: "0Eq=l
+0x064BCB: DIGSTAR
+0x064BD3: DIGPND
+0x064BDA: DIGCOMA
+0x064BE2: DIGDOT
+0x064BF1: SWITCH
+0x064C0D: PREFIX
+0x064C5D: PERCENT
+0x064C7E: %u  %u
+0x064CAE: RESP%d
+0x064CE0: untrusted.msntv-testsand.msn.com
+0x064D20: untrusted-daily.msntv-int.msn.com
+0x064D42: WEEKLY
+0x064D60: untrusted-weekly.msntv-int.msn.com
+0x064DA0: untrusted.msntv.ppe-int.msn.com
+0x064DC6: INTERN
+0x064DCF: ADVANCE
+0x064DD7: DEFAULT
+0x064DDF: REFRESH
+0x064DFB:   0.  0.  0.  0
+0x064E0B: %03d.%03d.%03d.%03d
+0x064E23: %ld,%03ld
+0x064E2D: %ld,%03ld,%03ld
+0x064E41: %d.%05d%s
+0x064E50: %u.%u.%u
+0x064E5D: %02d %02d %04d
+0x064E6C: UPDATE
+0x064E78: GATEWAY
+0x064EFD: SHOURS
+0x064F79: PBDRAM
+0x064F80: PBFLASH
+0x064F9E: DBGAPP
+0x064FB4: EBOOTID
+0x064FBC: %d.%05d
+0x064FC4: SECRET
+0x064FD2: SEL_SND
+0x064FDA: ERR_SND
+0x064FE2: LIM_SND
+0x064FEA: SUB_SND
+0x064FF2: TYP_SND
+0x065018: BOOT.SIG
+0x065021: DeleteReadOnlyFile
+0x06504E: SIGNSUB:
+0x065057: TBOOT.SIG
+0x065061: PKG.DIR
+0x0650A4: BUILD:
+0x0650B1: PARTITION:
+0x0650BC: PART%03d.DAT
+0x065113: BOOT.PRF
+0x06511C: BOOTPRF.BAK
+0x065128: BOOTARC.PRF
+0x065134: BOOTROM.DAT
+0x065140: BOOTLOG.TXT
+0x06514C: BOOTMSG.TXT
+0x065158: FACT.TXT
+0x065180: <%  unknown>
+0x065194: x0123456789abcdef
+0x0651A6: X0123456789ABCDEF
+0x0651E0: 0123456789abcdefghijklmnopqrstuvwxyz
+0x065245: http://
+0x06524D: @#,?&=+$:;"'
+0x065280: ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+0x06530F: ?456789:;<=
+0x065347:  !"#$%&'()*+,-./0123
+0x06536C: THECLUT
+0x065387: <Y;>B!@i+KtDPZ!V
+0x065678: CTFLBG
+0x0672F6: ?9577{
+0x0673C9: u55IuV
+0x067768: ;CgL&V
+0x06779C: }7VXuH
+0x0679B3: jt)rRC
+0x067E8E: H+B8!3
+0x068140: 43Dv8?
+0x0682FA: (h;RB 
+0x068411: Q/_/&+
+0x068771: 4$R3yz}
+0x0689A2: |&>PK$
+0x068F2F: _>l5s1
+0x069B30: Uk??&.'
+0x069B3E: DIGCOMA
+0x069B71: DIGPND
+0x069BC7: H9]dF9
+0x069BE4: DIGSTAR
+0x069C3C: HWFLBG
+0x069CA6: 9'~t'm?
+0x069CFF: 8;4<4|
+0x069D46: tqaaqaq
+0x069EDC: XXZYYy
+0x069FB3: \ZX\\|
+0x06A6B9: ESTYya
+0x06B1CE: aApAsb
+0x06B1D6: !VnA7Xj
+0x06B1F8: v0u+1}v
+0x06B612: >Fg\'3
+0x06C382: !+tW??
+0x06C57F: oV;M:1
+0x06C9B8: fGa'Rf
+0x06CA5F: Fwg~"e
+0x06CB37: 9"yA}}>
+0x06CDA8: j2@SgMz
+0x06D2F9: _e~_W,_r
+0x06D3B9: +URZey[
+0x06DA05: =ybX&z_g
+0x06E79A: 9'~.f_
+0x06E923: H^!KM}
+0x06E993: JDWx&:
+0x06ECB8: m%,TB{)
+0x06FFDE: >cXsW6
+0x0701BF: \bY=<H
+0x070239: MIia#M
+0x070CCD: w',Nx~
+0x070D5F: FYA}?P
+0x070DB9: xPY11V
+0x070FA6: y7K+Vbmj
+0x0710FC: k5*_GO
+0x07121D: >W7( iaB
+0x071227: ^3S^(R
+0x0712E3: ;Z#peqP
+0x07132F: -Z+wV{
+0x0715A5: ^r_s7M
+0x0715E3: 74^_+ou
+0x0716F0: `'hkGJ
+0x071816: x4Zou9q
+0x071D66: 9ivVt[V
+0x071D89: WxcVteUs
+0x072149: Y3lO-(
+0x072162: QYO:X#
+0x072366: 0'^Ipgd
+0x0723DB: :%w;Mk
+0x07275E: R7|]ZS
+0x072DB8: UPFLBG
+0x072E02: mdgb{`4
+0x072E30: (N y~!
+0x072F4A: o_WWggGg
+0x073086: Fz8;vj
+0x0737A4: \HA2~D
+0x074844:  $"m7o
+0x07495D: U'Z><;
+0x074A07: {pJ+6|2
+0x074B6B: F~+w>H
+0x075147: 5s1.|~
+0x07584B: ?2i-D0
+0x0758CF: 6z#(S6
+0x075975: ]Y byB
+0x075B1B: a]_]zYO
+0x075EDB: 70Q#pszj
+0x075F7E: ;y)8wpQ
+0x07612C: EKq7CE
+0x076210: [`)sHY
+0x076989: 4fVz.%
+0x076B4E: o2vM$]_
+0x076C32: #/S],=
+0x076DB3: Nu]&GU
+0x076F1D: S}?P]B
+0x0775C1: UPP_BG
+0x077859: @C>K?C
+0x078D34: *& -L'
+0x079063: &&Y+HD
+0x079E33: w08v/0o
+0x07A656: MeL:4b
+0x07A923: :MccL!
+0x07AA33: m]'>cV
+0x07AAA3: _%1= T
+0x07AECA: >s[&wbB
+0x07C023: ;D4:0_
+0x07CE30: TFO_BG
+0x07CE78: BCHqM:GL
+0x07CED3: 8D8B8J8v
+0x07CEEA: V836>6~V
+0x07CEF8: /(L(\T
+0x07D6DF: >2& I@
+0x07DF97: \us@&M
+0x07E713: {SwW#ow
+0x07E9CB: 5!gWo 
+0x07EA87: ktE8c#
+0x07F07B: Nhelf-
+0x07F188: wqb"vs
+0x07F974: DQ.A_6^
+0x07FBC0: Z#_WWM
+0x080028: Re8/t,
+0x080306: w.el$Wzn
+0x080888: u0J;e%
+0x080E31: >C8K8O
+0x0816AA: yYX`)I"
+0x081ACF: K?t@fg]
+0x0825F9: M\Zon,
+0x082A6C: -Uk(8A
+0x08306F: K477rsii~
+0x0836DB: 7ti} ]
+0x083785: p|3nFph
+0x083BDD: Z8Vt@Y
+0x083C9D: [b'elt
+0x083CAD: 5y{H.m
+0x083CBD:  R.<Z_
+0x083DBE: 9g1f.q
+0x083E2F: F^t]N-g
+0x083F82: nzUIN]
+0x08412B: QYe3u!G
+0x08413A: xZUM5zn}
+0x0841A7: v{u"M'
+0x0843C7: )N<1g7
+0x084DE8: Oo[.cffO
+0x08537B: DMA_BG
+0x085729: -n|~uJ
+0x085864: K?}TN*
+0x08588C: hj*_P/C
+0x0858AC: `#da01
+0x085950: >DE).A
+0x085BE0: XK@}T C,
+0x085D4C: LB2+}T`
+0x085F54: /-{JM[xC
+0x086057: 0AVC5k
+0x086933: SAD_BG
+0x086DD5: IT7$ji
+0x086F22: c?d?}1E
+0x08782F: p&8#_)
+0x087B0D: 5h5vS(m
+0x088488: =9_93v]
+0x088782: PICCODE
+0x0888F7: !-B:9MN
+0x08890F: .lJ$O>
+0x088BC3: PJbVd4
+0x088C89: 'rQ+R"
+0x088FF0: ;t"lOxuF
+0x089205: Q%etuUm
+0x089254: -yV+0Q^
+0x0892D0: TQCS}^i)]PR
+0x089342: L&*A7_
+0x0893E8: olimnq
+0x0893EF: 6>hlhjc
+0x0896B4: s}3.1`
+0x0897DA: s(-k6b
+0x0898DA: .tk3i9
+0x089A1F: %Kcb<^
+0x089A36: !J9?Q^#Jh{]k
+0x089ACD: ii+o!=nhk
+0x089AF7: %e%UYY
+0x089BD9: KamAyYQ
+0x089CF8: U1$se>
+0x08A4F6: &p`{5)
+0x08A6BB: )j5tg 
+0x08A6C8: /MSwkE
+0x08A731: dSW$rZ
+0x08AA42: 9,=IJu
+0x08AAFF: I,N)a)
+0x08AEB1: =CROMt
+0x08AFAF: &tg\Nw
+0x08B001: aKZG"h
+0x08B312: .='UvZ(
+0x08B4D4: sd;/mp;Ri
+0x08B622: #Plzq1;]
+0x08B8FB: ^:-+9}
+0x08BC5D: <LMj<@
+0x08BDC1: OIi `2
+0x08BDF4: ;FfjJm
+0x08BE4D: JV^'[yB
+0x08C204: 8nE0zchF
+0x08C6BB: u;ZcFT
+0x08C777: H[)~XTWL
+0x08C97B: GVQ!m_
+0x08CBF5: "Avd1S
+0x08CE01: GY"KQx9
+0x08CE7D: DY20FOP
+0x08D1B5: wTf#Ubc
+0x08D1F5: *jR%5V
+0x08D269: K%+#%&
+0x08D439: )Z8{.:
+0x08D572: 9qY--,
+0x08D5EF: PqmeDP`
+0x08D707: %v2f9\
+0x08D7D2: d%BTI(}
+0x08D9D2: !} PbV
+0x08DD22: W|sVP5m
+0x08DDB9: 4G,=/.
+0x08DF66: !nlmt@
+0x08E09D: |ef.e$_
+0x08E12E: C#6;yA
+0x08E654: 5yVY_k:
+0x08E6D8: \KI&6:vrXj
+0x08E86C: W}EutJ
+0x08EB4A: D]?/&9u
+0x08EEC4: Xv|xtd
+0x08F024: o7Uz0f
+0x08F10E: CSI_BG
+0x08F2B4: 8IA?A8%3
+0x08F533: O;a=>K
+0x08FC94: Y4aS*2
+0x08FD34: zvy\id
+0x08FE44: (6vPn[
+0x08FEA7: _<;2ay
+0x0900A9: EpUJSo
+0x09036B: 5cEX D
+0x090815: o7OR+71
+0x090AE4: d?T>cgp
+0x090C4D: CST_BG
+0x090D0A: h]2sv]
+0x090DCD: =Q1ukCQ"
+0x0915F7: pppx99&B
+0x091886: G4hGN]"
+0x091990: y'VNOI
+0x091B00: $NyigK}
+0x091C50: d+|+Cc
+0x091F11: e%-o6:
+0x092300: }AM~*w
+0x09259A: O'ep|23
+0x0927D3: geez(I
+0x092852: FSM_BG
+0x092A89: j}k$Z?,
+0x0932DA: Nh#yP/o
+0x093406: nR'"*xw
+0x0934DC: Z1o8#4
+0x09367C: ^cj'MM[
+0x093A23: P7')"wyJ
+0x093B13:  [R$6K
+0x093C13: 'y+keZ6
+0x094596: XJHVY 
+0x094605: 8=EMqv
+0x0946E3: bhNfi}
+0x094BC2: _ip^u@LRM^
+0x09523C: k-\Z8-
+0x096416: HrynFu"
+0x096584: L~y9r?
+0x096723: $E1OVjp<[
+0x096861: Q!a2{$
+0x096D7E: TBM~AY
+0x097674: E1Pfe<.
+0x09792C: dA$NAZ
+0x097998: 6gQu(b
+0x0979F1: 6oiC?u
+0x097A38: $)C?TQL'Qd
+0x097CF4: -R}['i
+0x097E8D: DIl<xz
+0x097EE5: =-sU%93
+0x0980ED: X?=MjKN
+0x098311: 0Z>pYT(I
+0x098652: y57.fNr
+0x09871F: SUB_SND
+0x098818: LIM_SND
+0x0988B3: lomnnnm
+0x09892E: YLdhPPHD
+0x0989C4: ,V]]]-PC
+0x0989E9: Nt[kKs3p26
+0x098A12: Pttttuu
+0x098A7E: qGMEYQ^VZR
+0x098A9B: mqIiYyEeUuM
+0x098AF4: q?k*EC
+0x098C01: "aa$("
+0x098C0D: 4LWQIYEU
+0x098D88: 4Y4W9<T
+0x098DA1: Og{kS#
+0x098E42: =fqqIiYyEeUuM-
+0x098E8E: r5U0f4e4f&
+0x098F75: l|zq'&
+0x099094: Vjj:wBR
+0x0990A9: 8842:>15=
+0x09910E: 0?;=91>6:2L
+0x09914F: pvvrb0@
+0x0991C9:  22"<<,,44$$
+0x099240: SEL_SND
+0x09931B: w\#+s|5<
+0x09945A: MB;@3o
+0x09954A: EY[frJ
+0x099573: ERR_SND
+0x09977B: XttHG`#H
+0x099CDF: G=cu}+
+0x099D0E: bgsmeQ
+0x09A3BA: u,/`\)
+0x09A5F9: Tyk*Oi
+0x09A63D: .6-uQZ
+0x09A8FF: TB1im]
+0x09AB4A: 2lTFR3N<x4js
+0x09AB86: g!MnoA
+0x09ADC0: tQB:)#
+0x09B026: 5nU{x+
+0x09B084: TYP_SND
+0x09B111:  F%(*(M
+0x09B27B: edsOvo
+0x09B3C7: 'XDf|^
+0x09B48C: ZEBhP0
+0x09C68C: b&?X}z
+0x09C7B8: <G:|Z>d
+0x09C927: b#h<2.
+0x09C9D6: B>J;,(Y
+0x09CB81: 47.@7Q $
+0x09CDF5: ><h*1F
+0x09D0AB: Voq*2r
+0x09D68B: EWwWW2
+0x09D800: nnEg>r
+0x09DF7F: }qGGGT#
+0x09E742: 'O_7>9
+0x09E93B: .ZL`V+
+0x09E9CE: p#LpW7
+0x09ECBB: .^L`V+
+0x09ED41: X}PYJ3
+0x09F00C: 12Ss40
+0x09F0C4: /cO m}B&_w
+0x09F0F2: lV3<&Lh
+0x09F141: y=&^1'
+0x09F23F: kBC*`=>
+0x09F476: Ufj#IZ
+0x09F7B4: i()n"}/9D
+0x09FF1C: ,?aK ?
+0x0A0D9F: >yTR`N
+0x0A1EE7: QJ*|qs
+0x0A28B3: 'hs[dU
+0x0A292D: 1y:xVHA
+0x0A30D8: ^Esrwqp
+0x0A318C: V3Vyl"
+0x0A33E8: ?|dSTk
+0x0A33FF: ,y;E8"t)
+0x0A343E: *T%7G{
+0x0A36E7: x/eKZ+
+0x0A3A69: 5\7^1B
+0x0A4169: R<qxW0
+0x0A4182: }|AuDE
+0x0A4281: cV"za)
+0x0A4440: -(snjO
+0x0A481B: /K5j^J
+0x0A4DBF: r4npU5
+0x0A4EB4: k-K]z'
+0x0A4F52: %)ywt2kM
+0x0A5087: hyf*IvuI?
+0x0A50CF: <H>1Cc?#
+0x0A5835: UPD_BG
+0x0A5930: NDWOwOwwOo
+0x0A6241: \@A4~H
+0x0A6B19: )`:;wvv
+0x0A75A7: +F~[w>H
+0x0A77F8: zu@?/:
+0x0A7A82: \6w)^e6s
+0x0A7DE4: r&_Roe'
+0x0A81AD: dU;::.]
+0x0A83E8: 6"'$\p
+0x0A866E: r>c3cG
+0x0A876B: dxS(9CQ
+0x0A8E34: z#sFA0
+0x0A8ED5: N5{#"R
+0x0A9135: 0u(>GeE7!
+0x0A92D2: tx/F/b
+0x0A9303: *k\RKj
+0x0A9592: ;-Iq:/
+0x0A97BB: ZVuOH}
+0x0A9A76: jI3nbX
+0x0A9ACE: %:B>~q
+0x0A9C23: nmszqH
+0x0A9C66: J~>P-g
+0x0AA03E: "I{_srrR
+0x0AA1E6: ~Nr-v}
+0x0AA3EA: e4eE0@
+0x0AA602: u:j~\C3
+0x0AA75E: ~cT;*M
+0x0AA79D: Kt5aJrO
+0x0AADB3: DIGDOT
+0x0AADDB: O_BUSY
+0x0AAF9E: O_NONE
+0x0AB0D5: O_OKAY
+0x0AB239: jms9NUi
+0x0AB256: DEFMPN
+0x0AB25E: 18668056278
+0x0AB26E: DEFBPN
+0x0AB276: 18668066278
+0x0AB286: DEFHOST
+0x0AB28E: headwaiter.msntv.msn.com
+0x0AB2AB: CRSHLOG
+0x0AB2BF: DEFPART
+0x0AB55E: Feacz!
+0x0AB7A3: fYwmh4t
+0x0AB7BF: I@nf<#p
+0x0ABDF5: 3Bp`8B
+0x0ABF12: K!L~};~i
+0x0ABFDA: +upPFY
+0x0AC130: O_PULS
+0x0AC30B: O_TOUC
+0x0AC52B: le`x"w
+0x0AC6BE: HAN_DEV
+0x0AC7AC: HAN_REL
+0x0AC7E6: CSemg4ZM
+0x0AC89A: HAN_FAC
+0x0AC972: py^Duu
+0x0AC988: HAN_DCR
+0x0AC9F2: HAN_FCR
+0x0ACA1B: ,SIL1{K
+0x0ACCF1: ~o=KIl.{
+0x0AD44C: Jupg/yQl
+0x0AD479: ~Tupg/
+0x0AD597: Y4HCEmO
+0x0AD7BB: F>l[|tV!
+0x0AD9D2: d2;wfvf
+0x0ADDCF: .,A+.>s
+0x0ADFFD: <%Gsm^8
+0x0AE061: 1*wg"M1!
+0x0AE15F: g&.&gf:
+0x0AE24B: t/A+.>
+0x0AE7B6: bQx55Vi
+0x0AE832: ]yf2ef:
+0x0AEE54: ^REW=y
+0x0AF04D: *4ybZ#
+0x0AF68B: fQ ,oeJ
+0x0AFD09: F+wve*
+0x0B0060: !%{XK$>q
+0x0B02DB: je=Tum
+0x0B09BE: $fv~y+~
+0x0B0EA6: =GE+SlT
+0x0B1120: x(7kqS
+0x0B140D: i))iiP
+0x0B1499: Q~yz^ZV3
+0x0B1733: ]n^An~^n
+0x0B17CC: k`?*zt
+0x0B1910: [P`h@`h`@
+0x0B19FB: myyYEE9
+0x0B1B4F: -+APPT
+0x0B1CA1: 3?1a^<
+0x0B1E0F: h\lB|L"
+0x0B21CB: ot^ZV3
+0x0B25FE: [Hz@0O
+0x0B2691: qse~Nl
+0x0B271F: %= 8$(0$
+0x0B280D: }5!~~b
+0x0B2936: {NaQ>p8
+0x0B2B06: *%=5mu
+0x0B2D6B: -0($08
+0x0B2E54: 7^]4?v~
+0x0B3290: o-Lz3i
+0x0B32A4: }5.~n\
+0x0B3623: _D~E*s
+0x0B36CA: &7h jR
+0x0B4988: )>L_>e?
+0x0B49B3: [b3HC9;
+0x0B4B64: 79o*pP
+0x0B4C40: 9s>X8eU
+0x0B4C86: W)o*pP
+0x0B54F0: |YSOrYv
+0x0B561C: .-oZpP
+0x0B5790: SPLASH
+0x0B5BEA: 'AJ>X8a
+0x0B60F8: )2S87C
+0x0B66A5: ~!4c!9
+0x0B66D9: HM0Y,B
+0x0B6A12: 4ZNrce
+0x0B6AC0: Ny~}VbMZ,
+0x0B6DAA: bO<_DB
+0x0B6FC0: bCnK|w
+0x0B7339: vFMOGGefr
+0x0B755B: M{Ks}ev
+0x0B79C4: VE^wNN
+0x0B7A31: 5+Zm>Ja
+0x0B7AF8: \U\X]Z
+0x0B7CA0: Cehyz|+
+0x0B7E37: ;{WU_G
+0x0B7E52: kZYqIB$
+0x0B7EEA: AwT?sf
+0x0B7F2F: <7;7#=!66-
+0x0B7FEC: >UxGsw:!
+0x0B8141: X}QvzD
+0x0B82EC: >*o[?t#
+0x0B83C1: W]Afa|
+0x0B83EC: f}}ynVR
+0x0B8408: DR!/IF
+0x0B8562: k|g +g
+0x0B8913: IAGbBV
+0x0B891B: FZmeBhYt
+0x0B8C7D: 5tHFK&
+0x0B8D20: ^ACE1uKA
+0x0B8EBC: JilpERx+
+0x0B8F78: MMNj]F,
+0x0B9118: ~S[ZL//
+0x0B918F: TZNR}v
+0x0B9525: ca[Kk}a6N+,
+0x0B96F8: >z~zc}
+0x0B9811: MzXkwTIt
+0x0B98B4: uAFz]Y
+0x0B9CB8: WuvtF{
+0x0B9CDF: 6WO*L%
+0x0B9CFB: ZUK}es}
+0x0B9FF4: ~}m]c}Uc]E
+0x0BA256: sXh9]\&
+0x0BA3FD: ,vwK#Z
+0x0BA632: !3+3kK
+0x0BA64D: U<z7^9}
+0x0BAA46: \u7]q3].
+0x0BAE37: .WXz"PX
+0x0BAE6B: V8Clbm
+0x0BB0EE: Ef}OFU
+0x0BB370: V`A~~~
+0x0BB5A8: iO)~qA|
+0x0BB869: w+27'W
+0x0BBAA4: ge/*^>c
+0x0BBB2B: =5%5//O{
+0x0BBC9E: tx56:Z{
+0x0BBDC9: ahxRj1v
+0x0BBE3E: NJHJMI
+0x0BC05A: bSSRcoE
+0x0BC1A2: X!&:F}!
+0x0BC24F: &j,9&jZ
+0x0BC7E4: rui)P^
+0x0BC8BE: XZ?ybOc
+0x0BCB01: uNmu#k
+0x0BCE80: MACID = %02X-%02X-%02X-%02X-%02X-%02X
+0x0BCEC0: modem port line status = 0x%02X
+0x0BCF00: modem port int enable = 0x%02X
+0x0BCF20: waiting for interrupts got %d
+0x0BCF40: Modem int id 0x%02X read count %d
+0x0BCF63: enabling ints
+0x0BCF72: Okay type into modem port
+0x0BCFE0: Parallel mode = %X mux = %X addr = %X
+0x0BD007: Keyboard not reset
+0x0BD01B: MAC EEPROM bad csum
+0x0BD040: MACID = 0x%02X%02X%02X%02X%02X%02X
+0x0BD080: Link detected = %d, speed = %d
+0x0BD0A0: dev 0, func 0, bad vendor ID 0x%04x
+0x0BD0C5: VendorID is 0x%04X
+0x0BD0E0: dev 0, func 0, bad device ID 0x%04x
+0x0BD105: DeviceID is 0x%04X
+0x0BD120: dev 0, func 0, bad device kPCI_SubClassCode 0x%04x
+0x0BD154: SubClassCode is 0x%04X
+0x0BD180: dev 0, func 0, bad device kPCI_BaseClassCode 0x%04x
+0x0BD1B5: BaseClassCode is 0x%04X
+0x0BD1CE: Revision ID is 0x%02X
+0x0BD200: dev 2, func 0, bad kVendorID_Intel 0x%04x
+0x0BD240: dev 2, func 0, bad kPCI_Device_ID_Reg 0x%04x
+0x0BD280: dev 2, func 0, bad kPCI_SubClassCode 0x%04x
+0x0BD2AD: Testing ICH4 Southbridge
+0x0BD2C7: Vendor ID is 0x%04X
+0x0BD2DC: HUB Device ID is 0x%04X
+0x0BD2F5: Device ID is 0x%04X
+0x0BD30A: LPC Vendor ID is 0x%02X
+0x0BD323: LPC Device ID is 0x%02X
+0x0BD33C: LPC Revision ID is 0x%02X
+0x0BD357: IDE Vendor ID is 0x%02X
+0x0BD370: IDE Device ID is 0x%02X
+0x0BD389: IDE Revision ID is 0x%02X
+0x0BD3A4: USB1 Vendor ID is 0x%02X
+0x0BD3BE: USB1 Device ID is 0x%02X
+0x0BD3D8: USB2 Vendor ID is 0x%02X
+0x0BD3F2: USB2 Device ID is 0x%02X
+0x0BD40C: SMB Vendor ID is 0x%02X
+0x0BD425: SMB Device ID is 0x%02X
+0x0BD43E: AC97 Device ID is 0x%02X
+0x0BD458: RTC Battery support disabled
+0x0BD476: Device ID is 0x%02X
+0x0BD48B: SuperIO Device ID is 0x%02X
+0x0BD4A8: SuperIO Revision is 0x%02X
+0x0BD4E0: SuperIO offset 0x%02x = 0x%02x
+0x0BD520: Testing %s serial port (is inited %d)
+0x0BD560: HWInitSerialPort port %d failed
+0x0BD581: scratchpad
+0x0BD5A0: SIO SP at 0%X wrote 0x%02X, read 0x%02X
+0x0BD5C9: Loopback DTR/DSR
+0x0BD5DB: hi failed
+0x0BD5E6: hi DDSR failed
+0x0BD5F6: lo failed
+0x0BD601: lo DDSR failed
+0x0BD611: Loopback RTS/CTS
+0x0BD623: hi DCTS failed
+0x0BD633: lo DCTS failed
+0x0BD643: Loopback OUT1/RI
+0x0BD655: Loopback OUT2/DCD
+0x0BD668: hi DDCD failed
+0x0BD678: lo DDCD failed
+0x0BD688: data timeout
+0x0BD696: data mismatch 0x%02X 0x%02X
+0x0BD6B3: USB1 VID is 0x%04x
+0x0BD6C7: USB1 DID is 0x%04x
+0x0BD6DB: USB1 REV is 0x%02x
+0x0BD6EF: USB2 VID is 0x%04x
+0x0BD703: USB2 DID is 0x%04x
+0x0BD717: USB2 Rev is 0x%02x
+0x0BD72B: USB1 SSVID is 0x%04x
+0x0BD741: USB1 SSDID is 0x%04x
+0x0BD757: USB2 SSVID is 0x%04x
+0x0BD76D: USB2 SSDID is 0x%04x
+0x0BD783: USB1 release num 0x%02x
+0x0BD7A0: kICH4_Function_USB_1 release num too low
+0x0BD7CA: USB2 release num 0x%02x
+0x0BD800: kICH4_Function_USB_2 release num too low
+0x0BD82A: USB1 address invalid
+0x0BD840: USB1 address is 0x%04x
+0x0BD858: USB2 address is 0x%04x
+0x0BD870: USB1 port control is 0x%04x
+0x0BD88D: USB2 port control is 0x%04x
+0x0BD8AA: USB1 port 0 status is 0x%04x
+0x0BD8C8: USB1 port 1 status is 0x%04x
+0x0BD8E6: USB1 SOFMOD status is 0x%04x
+0x0BD904: USB2 port 0 status is 0x%04x
+0x0BD922: USB2 port 1 status is 0x%04x
+0x0BD940: USB2 SOFMOD status is 0x%04x
+0x0BD964: AC97 VID 0x%04x
+0x0BD975: AC97 DID 0x%04x
+0x0BD986: AC97 RID 0x%02x
+0x0BD997: AC97 SSVID 0x%04x
+0x0BD9AA: AC97 SSDID 0x%04x
+0x0BD9BD: HW_InitAudio failed
+0x0BD9D2: AC97 ID %04X
+0x0BDA00: %d Hz %d sec tone %s vol %d%%
+0x0BDA20: Invalid video encoder id 0x%X
+0x0BDA40: Conexant Aquila Lite w/ MacroVision version %d
+0x0BDA70: PAL or SECAM bits set
+0x0BDA87: video enc write %X failed %X
+0x0BDAA5: solid red, hit key
+0x0BDAB9: solid green, hit key
+0x0BDACF: solid blue, hit key
+0x0BDAE4: solid white, hit key
+0x0BDAFA: solid black, hit key
+0x0BDB20: Showing video blue field, hit key
+0x0BDB43: Showing color bars, hit key
+0x0BDB60: Showing flicker filter color bars, hit key
+0x0BDB8C: disable video out, hit key
+0x0BDBC3: FACT.TXT
+0x0BDBE0: Copyright (C) Microsoft Corporation
+0x0BDC60: Memory test from 0x%08x to 0x%08x level %d
+0x0BDCA0: compare failed wrote: %X read: %X at %X
+0x0BDCE0: march 1 failed wrote: %X read: %X at %X
+0x0BDD20: march 0 failed wrote: %X read: %X at %X
+0x0BDD60: sparse compare (%s) failed wrote: %X read: %X at %X
+0x0BDD95: InitHeap failed
+0x0BDDA6: %s IDE Stat: 0x%0X
+0x0BDDBA: IDE Err: 0x%0X
+0x0BDDCA: IDE Addr: 0x%0X
+0x0BDDDB: IDE CDH: 0x%0X
+0x0BDDF6: IDE Err: %X Stat: %X
+0x0BDE0C: Sector %d had %d writes
+0x0BDE25: CFST failed %X
+0x0BDE35: FlashSize %d invalid
+0x0BDE4B: TestFlashSector %d failed
+0x0BDEC0: Starting full flash test. Enter a key to stop test.
+0x0BDEF4: If you stop any other way flash contents may be left corrupted.
+0x0BDF35: Sector %d of %d
+0x0BDF46: Test aborted by user.
+0x0BDF60: modem serial port test failed
+0x0BDF80: RTC current: 0x%08X %02d:%02d:%02d %02d/%02d/%02d
+0x0BDFB3: testing for %d seconds
+0x0BDFE0: RTC says %d elapsed after waiting %d seconds
+0x0BE00E: CMOS mem fail %X %X %X
+0x0BE040: GetTimeGMT() after SetTimeGMT(0x40004000) says 0x%08X
+0x0BE080: GetTimeGMT() after SetTimeGMT(0x%08x) says 0x08x
+0x0BE0C0: Timeout waiting for ACK from keyboard result
+0x0BE0EE: 8042 KIF no response
+0x0BE104: 8042 KIF OK
+0x0BE111: 8042 KIF clock stuck low
+0x0BE12B: 8042 KIF clock stuck high
+0x0BE146: 8042 KIF data stuck low
+0x0BE15F: 8042 KIF data stuck high
+0x0BE179: 8042 KIF res: %X
+0x0BE18B: 8042 test no res
+0x0BE19D: 8042 test %X
+0x0BE1AB: 8042 qv
+0x0BE1B4: 8042 v %X
+0x0BE1BF: 8042 command byte is %X
+0x0BE1D8: 8042 cmd d = %X
+0x0BE1E9: 8042 cmd e %X
+0x0BE1F8: 8042 echo %X %X
+0x0BE209: kbd ena %X
+0x0BE215: kbd ena2 %X
+0x0BE222: kbd echo %X
+0x0BE22F: kbd echo2 %X
+0x0BE23D: kbd ID ACK %X
+0x0BE24C: kbd ID ACK2 %X
+0x0BE25C: kbd id1 %X
+0x0BE268: kbd id2 %X
+0x0BE274: PICTest failed
+0x0BE284: PIC version 0x%04X
+0x0BE29F: reset fail
+0x0BE2AB: PIC result %d
+0x0BE2BA: HW_TestGraphics
+0x0BE2CB: HW_TestGraphics failed
+0x0BE300: Out parallel 0x%02x read 0x%02x
+0x0BE321: POST Err 0x%02X (%d)
+0x0BE341: '%s' invalid URL
+0x0BE353: Running test %s ...
+0x0BE369: passed.
+0x0BE373: failed.
+0x0BE380: battery
+0x0BE3A0: Clear flash data: type 1 to clear part map, 2 to clear everything, 0 to cancel
+0x0BE400: Clear part map and boot partition filesystem
+0x0BE42E: Clear entire flash
+0x0BE460: Clear flash complete, result = %d
+0x0BE48A: volume (00-FF):
+0x0BE49B: freq (00-7FFF):
+0x0BE4AC: secs (01-0F):
+0x0BE4BB: bal (00-ff):
+0x0BE4E0: %d Hz %d sec bal %X vol (%X) %d%%
+0x0BE508: parallel
+0x0BE511: northbridge
+0x0BE51D: southbridge
+0x0BE529: SouthBridge test failed
+0x0BE542: SuperIO
+0x0BE54A: Serial
+0x0BE580: Displaying received IR codes. Hit any key to stop.
+0x0BE5B4: IR: 0x%02x
+0x0BE5C0: graphics
+0x0BE5E0: Displaying video test pattern.
+0x0BE600: Press any key to continue.
+0x0BE620: Enter an RGB value to fill screen with or return to exit
+0x0BE661: Setting frame buffer to 0x%08X
+0x0BE681: ethernet
+0x0BE6A1: Enter box IP addr or return for DHCP:
+0x0BE6C8: subnet mask:
+0x0BE6DC: gateway:
+0x0BE6E6: proxy:
+0x0BE6F4: settings failed
+0x0BE705: IP addr: %s
+0x0BE712: subnet mask: %s
+0x0BE723: DNS:  %s
+0x0BE72D: Gateway: %s
+0x0BE73A: Proxy: %s
+0x0BE745: Reloading bootrom from '%s'.
+0x0BE763: Reloading bootrom failed.
+0x0BE77E: Enter id:
+0x0BE78A: Re-enter to verify:
+0x0BE7A0: Warning: group address bit set
+0x0BE7C0: Warning: local admin bit set
+0x0BE7DF: OK - rebooting
+0x0BE7EF: Displaying flash info.
+0x0BE807: Enter phone number:
+0x0BE81C: Dial '%s'
+0x0BE840: Dialed number, waiting %d secs
+0x0BE860: Modem response = %d, rate = %d
+0x0BE880: Connected = %d
+0x0BE890: Dialing failed
+0x0BE8A0: Enter IP address:
+0x0BE8B3: No ethernet
+0x0BE8C0: Send log to '%s'.
+0x0BE8D3: Invalid IP address
+0x0BE901: Reset service clock? (type 'y')
+0x0BE922: Cancelled
+0x0BE92D: Did reset
+0x0BE93F: Restoring default settings.
+0x0BE95D: Size must be 1, 2 or 4
+0x0BE976: Write 0x%02X to port 0x%04X
+0x0BE994: Write 0x%04X to port 0x%04X
+0x0BE9B2: Write 0x%08X to port 0x%04X
+0x0BE9D0: Read byte from port 0x%04X
+0x0BE9EC: Read 0x%02X
+0x0BE9FA: Read int16 from port 0x%04X
+0x0BEA17: Read 0x%04X
+0x0BEA25: Read int32 from port 0x%04X
+0x0BEA42: Read 0x%08X
+0x0BEA50: Count too large
+0x0BEA81: Dumping 0x%04X %s from 0x%08x to 0x%08x
+0x0BEAAA: %08X: 
+0x0BEABE: Reading byte from 0x%08X
+0x0BEAD8: <Adr Err>
+0x0BEAE4: Reading int16 from 0x%08X
+0x0BEB00: Reading int32 from 0x%08X
+0x0BEB21: Writing byte 0x%02X to 0x%08X
+0x0BEB41: Adr Err 0x%08X
+0x0BEB61: Writing int16 0x%04X to 0x%08X
+0x0BEBA1: Writing int32 0x%08X to 0x%08X
+0x0BEBE1: Reading %d-byte value from PCI config(0x%02X,0x%02X,0x%02X,0x%02X)
+0x0BEC41: Write byte 0x%02X to PCI config(0x%02X,0x%02X,0x%02X,0x%02X)
+0x0BEC81: Write word 0x%04X to PCI config(0x%02X,0x%02X,0x%02X,0x%02X)
+0x0BECC1: Write long 0x%08X to PCI config(0x%02X,0x%02X,0x%02X,0x%02X)
+0x0BECFF: Video Enc[0x%X] = 0x%X
+0x0BED20: Wrote Video Enc[0x%X] with 0x%X
+0x0BEDD4: quit examine mode
+0x0BEE00: show this examine command list
+0x0BEE20: display block of memory long words: l hex_address hex_length
+0x0BEE60: display block of memory bytes: b hex_address hex_length
+0x0BEEA0: write video encoder: V hex_register
+0x0BEEE0: read video encoder: v hex_register
+0x0BEF20: write PCI config space: P [1|2|4] hex_bus hex_device hex_func hex_reg val
+0x0BEF80: read PCI config space: p [1|2|4] hex_bus hex_device hex_func hex_reg
+0x0BEFE0: write memory: M [1|2|4] hex_address data
+0x0BF020: read memory: m [1|2|4] hex_address
+0x0BF060: write data to i/o port: I [1|2|4] hex_portnum hex_data
+0x0BF0A0: read data from i/o port: i [1|2|4] hex_portnum
+0x0BF0D0: Choose examine option:
+0x0BF0E8: %c: %s
+0x0BF100: Size options 1,2,4 select 8-bit, 16-bit and 32-bit data
+0x0BF147: Enter URL:
+0x0BF153: msntvtest/
+0x0BF160: Loading service app from http://%s%s
+0x0BF185: console
+0x0BF192: Enter server URL:
+0x0BF1C0: Loading customer app from http://%s%s
+0x0BF1E7: Enter IP address to ping:
+0x0BF202: Trying '%s' 3 ICMP
+0x0BF216: Timed out
+0x0BF221: Reply from %s took %d msec
+0x0BF23D: Trying '%s' 3 times HTTP
+0x0BF3F0: Run all tests in sequence
+0x0BF40A: List contents of CF
+0x0BF41E: Show Box Hardware Info
+0x0BF435: Show Box Info
+0x0BF443: Examine memory
+0x0BF452: Reset service clock
+0x0BF466: Reset factory settings
+0x0BF480: Video test and show test screen
+0x0BF4A0: USB test
+0x0BF4A9: Timer test
+0x0BF4B4: Serial port test
+0x0BF4C5: RAM test
+0x0BF4CE: quit and reboot
+0x0BF4DE: PIC test
+0x0BF4E7: Send log to server
+0x0BF4FA: Northbridge test
+0x0BF50B: Modem test
+0x0BF516: Blink LEDs
+0x0BF540: Force reload customer application
+0x0BF580: Load and run service application
+0x0BF5A1: Echo IR input
+0x0BF5AF: List commands
+0x0BF5C0: Ethernet parameters { address mask dns1 dns2 gateway } 
+0x0BF5F8: Erase CF
+0x0BF601: CF test
+0x0BF609: Ethernet test
+0x0BF617: Dial a phone number
+0x0BF62B: RTC and CMOS test
+0x0BF63D: Southbridge/SuperIO tests
+0x0BF657: Audio Player
+0x0BF664: Audio test
+0x0BF66F: Ping IP address
+0x0BF680: Choose option:
+0x0BF691: MSNTV Service Menu
+0x0BF6A5: BoxID: %s
+0x0BF6C0: Version: %u Build: %u MSNTV CRC: %u MD5: %08X %08X %08X %08X
+0x0BF6FE: POST: %02X
+0x0BF70A: abceflmnprstuvRunning all tests
+0x0BF72B: Test: %s
+0x0BF735: passed
+0x0BF73C: failed
+0x0BF743: Test %s.
+0x0BF760: Completed all tests with %d failures
+0x0BF78D: BOOT.SIG
+0x0BF7B4: %d Hz %d sec tone %s
+0x0BF921: Qkkbal
+0x0C1314: PIC12F629 rev %d
+0x0C1326: PICCODE
+0x0C1360: 2-8$7afEu3457NW2350sdjhfTaasDfj#dgketjuasfdgasfjdkGgkdg%dgKt&egJkgk
+0x0C13C0: pablo was here on a sunny summer day
+0x0C1400: flashWrite: src=%08X, off=%08X, n=%08X
+0x0C1440: Warning...writing to partial block.
+0x0C1480: off=%08X n=%X block=%d(%X-%X) blockOff=%X blockBytes=%X
+0x0C14B9: Error erasing block %d
+0x0C14E0: Error writing to address %08X
+0x0C1500: $PnPblk < flashBlockCnt()
+0x0C151A: flash_blocks.c
+0x0C1529: Assert failed at %s:%d (%s)
+0x0C16E0: Ring Timeout...
+0x0C1700: Ring Buffer Lockup in rb_reserve.
+0x0C1723: Reservation exceeded!
+0x0C1740: TAIL 0x%lx is not correctly aligned!
+0x0C1766: TAIL 0x%lx is in Dead Zone!
+0x0C1783: Intel Springdale/G Chipset
+0x0C179E: Intel 845G Chipset
+0x0C17B1: Intel 835 Chipset
+0x0C17C3: Intel 830M  Chipset
+0x0C17D7: Intel 855 Chipset
+0x0C1800: igd_driver_init failed to create context
+0x0C1840: igd_driver_init failed query_bridge()
+0x0C1880: igd_driver_init failed query_vga()
+0x0C18C0: Null context passed to igd_driver_config
+0x0C18EA: Config Bridge Failed
+0x0C1900: Config VGA failed
+0x0C1913: Init Modules Failed
+0x0C1940: Null context passed to igd_driver_save_restore().
+0x0C1973: Bridge device NOT found.
+0x0C198D: Error occured reading RID
+0x0C19A8: Error occured reading CAPREG
+0x0C19E0: Error occured reading CORECLK
+0x0C19FF: VGA device NOT found.
+0x0C1A16: Error occured reading MMADR
+0x0C1A33: Error occured reading GMADR
+0x0C1A50: Error, GTT mapping failure
+0x0C1A80: Ring Timeout...
+0x0C1AA0: Ring Buffer Lockup in rb_reserve.
+0x0C1AC3: Reservation exceeded!
+0x0C1AE0: TAIL 0x%lx is not correctly aligned!
+0x0C1B06: TAIL 0x%lx is in Dead Zone!
+0x0C1B23: rcs_dsp_init() failed.
+0x0C1B3B: pi_init() failed.
+0x0C1B60: Error, "%s" init_device failed = 0x%x
+0x0C1B87: Error, program_port error.
+0x0C1BA3: Timeout waiting for sync
+0x0C1BC0: Error, memory allocation failed.
+0x0C1BE2: Internal error.
+0x0C1C00: Error, passed memory is not enough to return modes.
+0x0C1C40: Error (usage), wrong parameters passed
+0x0C1C80: Error, display context allocation request failed
+0x0C1CB2: hDisplay is NULL.
+0x0C1CE0: Error, Empty display handle list passed.
+0x0C1D20: Error, no display handle passed.
+0x0C1D60: Error, number of displays != number of pt_infos.
+0x0C1DA0: Error, frame buffer validation failed.
+0x0C1DE0: Error, unable to get cursor resource
+0x0C1E20: Error, igd_gmm_alloc_surface, no memory 
+0x0C1E60: Error, pixel_format validation failed.
+0x0C1EA0: No memory for 1080 Transition
+0x0C1EC0: Error, rcs_dsp_update failed in 1080 transition.
+0x0C1F00: Error, invalid display handle.
+0x0C1F20: Error, Null fb_info or pt_info.
+0x0C1F60: Error, cannot find a matching mode.
+0x0C1F85: 1080 Transition Failed.
+0x0C1FA0: Error, rcs_dsp_update failed.
+0x0C1FC0: Error (usage), invalid display handle
+0x0C2000: Error (usage), no allocation type specified
+0x0C2040: Error (usage), can't specify NEW_PORT/NEW_PIPE w/o a valid display handle!
+0x0C208C: Unsuported PORT type request
+0x0C20AA: Return
+0x0C20C0: Error, invalid display handle
+0x0C20DF: pFbInfo/pPtInfo is NULL.
+0x0C2100: Flip requested before fb alloc (from igd_alter_display).
+0x0C2140: Flip requested on non-double buffered framebuffer
+0x0C2180: Error, PD set_power returned = 0x%x
+0x0C21C0: Error, Invalid power mode = 0x%x
+0x0C2200: Error, null display handle passed.
+0x0C2240: Error, paning cannot be done. fb, pt infos weren't set.
+0x0C2280: Currently this display is not enabled.
+0x0C22C0: Error, invalid offsets are passing frame buffer.
+0x0C2300: Invalid driver handle or hw_info.
+0x0C2340: Program Pipe called without timings!
+0x0C2380: No Phys pointer available for cursor
+0x0C23C0: Cursor not supported for this device
+0x0C2400: Ring Timeout...
+0x0C2420: Ring Buffer Lockup in rb_reserve.
+0x0C2443: Reservation exceeded!
+0x0C2460: TAIL 0x%lx is not correctly aligned!
+0x0C2486: TAIL 0x%lx is in Dead Zone!
+0x0C24C0: Ring Timeout...
+0x0C24E0: Ring Buffer Lockup in rb_reserve.
+0x0C2503: Reservation exceeded!
+0x0C2520: TAIL 0x%lx is not correctly aligned!
+0x0C2546: TAIL 0x%lx is in Dead Zone!
+0x0C2580: In igd_pwr_alter:-Device context is null
+0x0C25C0: In igd_pwr_alter:- Memory not allocated yet. Power Module Not Initialised
+0x0C2620: Ring Timeout...
+0x0C2640: Ring Buffer Lockup in rb_reserve.
+0x0C2663: Reservation exceeded!
+0x0C2680: TAIL 0x%lx is not correctly aligned!
+0x0C26A6: TAIL 0x%lx is in Dead Zone!
+0x0C26E0: Error, could not rb_reserve(4)
+0x0C2700: Error, detected ring buff lockup when checking sync
+0x0C2740: Error, No status struct passed in...
+0x0C2780: Error, No ring buffer allocated...
+0x0C27C0: IGD Miniport: igd_reg_com_read failed, operation not PID 
+0x0C2800: IGD Miniport: igd_reg_com_read failed, read flag not set 
+0x0C2840: Ring Timeout...
+0x0C2860: Ring Buffer Lockup in rb_reserve.
+0x0C2883: Reservation exceeded!
+0x0C28A0: TAIL 0x%lx is not correctly aligned!
+0x0C28C6: TAIL 0x%lx is in Dead Zone!
+0x0C2900: Null Driver Handle in igd_reset_alter
+0x0C2927: HARD RESET
+0x0C2933: SOFT RESET
+0x0C2940: Ring Timeout...
+0x0C2960: Ring Buffer Lockup in rb_reserve.
+0x0C2983: Reservation exceeded!
+0x0C29A0: TAIL 0x%lx is not correctly aligned!
+0x0C29C6: TAIL 0x%lx is in Dead Zone!
+0x0C2A00: Error, No matching pixel_format in plane.
+0x0C2A40: Error (usage), FB is smaller than req resolution
+0x0C2A80:           FB width  = %ld, matched width  = %ld
+0x0C2AC0:           FB height = %ld, matched height = %ld
+0x0C2B00: NULL Port info detected, returning
+0x0C2B24: Error, couldn't find a mode.
+0x0C2B60: Ring Timeout...
+0x0C2B80: Ring Buffer Lockup in rb_reserve.
+0x0C2BA3: Reservation exceeded!
+0x0C2BC0: TAIL 0x%lx is not correctly aligned!
+0x0C2BE6: TAIL 0x%lx is in Dead Zone!
+0x0C2C03: rb_reserve returned error.
+0x0C2C1F: rb_update returned error.
+0x0C2C40: Previoius vBlank has not occured
+0x0C2C80: Ring Timeout...
+0x0C2CA0: Ring Buffer Lockup in rb_reserve.
+0x0C2CC3: Reservation exceeded!
+0x0C2CE0: TAIL 0x%lx is not correctly aligned!
+0x0C2D06: TAIL 0x%lx is in Dead Zone!
+0x0C2D40: Unable to get memory for pi_context.
+0x0C2D80: Error, null pd_driver received.
+0x0C2DC0: pi_register: unknown display type = 0x%lx
+0x0C2E00: Error: Unable to allocate memory for callback context.
+0x0C2E38: Unable to initialize PD
+0x0C2EE0: Second ganged/RGBA port N/A or already allocated.
+0x0C2F20: port driver: get timing list error.
+0x0C2F60: Error: Null callback context passed.
+0x0C2FA0: Error: Null pd_driver in port entry.
+0x0C2FC6: Error: Unknown port type.
+0x0C2FE1: Error: Null pd_driver.
+0x0C3000: Error, PD set_power() returned: 0x%x
+0x0C3040: Error, PD set_mode returned: 0x%x
+0x0C3080: Error, Invalid power state: 0x%lx
+0x0C30C0: Error, PD set_power returned: 0x%x
+0x0C3100: No mult_port setting in RGBA port programming!
+0x0C3140: Ring Timeout...
+0x0C3160: Ring Buffer Lockup in rb_reserve.
+0x0C3183: Reservation exceeded!
+0x0C31A0: TAIL 0x%lx is not correctly aligned!
+0x0C31C6: TAIL 0x%lx is in Dead Zone!
+0x0C31E3: Error, Request for U/K RB
+0x0C3200: Error, Cannot support rings without HW status page
+0x0C3234: Error, Out of RB resources
+0x0C3260: Error, Bad size specified for ring buffer: 0x%x
+0x0C32A0: Error, Unable to allocate memory for ring buffer info
+0x0C32D7: Freeing unknown ring buffer.
+0x0C3300: Ring Timeout...
+0x0C3320: Ring Buffer Lockup in rb_reserve.
+0x0C3343: Reservation exceeded!
+0x0C3360: TAIL 0x%lx is not correctly aligned!
+0x0C3386: TAIL 0x%lx is in Dead Zone!
+0x0C33C0: Unable to allocate memory for vga memory
+0x0C3400: Trying to save mode state without restoring?
+0x0C3440: Trying to restore a NULL mode state
+0x0C3480: Trying to restore NULL VGA memory
+0x0C34C0: Ring Timeout...
+0x0C34E0: Ring Buffer Lockup in rb_reserve.
+0x0C3503: Reservation exceeded!
+0x0C3520: TAIL 0x%lx is not correctly aligned!
+0x0C3546: TAIL 0x%lx is in Dead Zone!
+0x0C3580: Invalid PCI device handle.
+0x0C359C: Out of PCI device handles!
+0x0C35C0: Ring Timeout...
+0x0C35E0: Ring Buffer Lockup in rb_reserve.
+0x0C3603: Reservation exceeded!
+0x0C3620: TAIL 0x%lx is not correctly aligned!
+0x0C3646: TAIL 0x%lx is in Dead Zone!
+0x0C3680: Error: Unable to allocate memory for port driver.
+0x0C36B3: Analog Port Driver
+0x0C36E0: Error: Received null callback.
+0x0C3700: Error: Received null context, cannot allocate a context.
+0x0C3740: Error: Unable to allocate memory for port driver context.
+0x0C3780: Ring Timeout...
+0x0C37A0: Ring Buffer Lockup in rb_reserve.
+0x0C37C3: Reservation exceeded!
+0x0C37E0: TAIL 0x%lx is not correctly aligned!
+0x0C3806: TAIL 0x%lx is in Dead Zone!
+0x0C3840: Could not calculate clock %ld, returning default.
+0x0C3880: Clock %ld could not be programmed
+0x0C38C0: Ring Timeout...
+0x0C38E0: Ring Buffer Lockup in rb_reserve.
+0x0C3903: Reservation exceeded!
+0x0C3920: TAIL 0x%lx is not correctly aligned!
+0x0C3946: TAIL 0x%lx is in Dead Zone!
+0x0C39A0: Error, could not allocate NORMAL priority ring buffer
+0x0C39E0: Error, could not allocate INTERRUPT prty ring buffer
+0x0C3A20: Error, could not allocate POWER priority ring buffer
+0x0C3A60: Unable to allocate requested pipe
+0x0C3AA0: Error, unable to allocate ring buffers
+0x0C3AE0: Error, internal error while freeing multi_port.
+0x0C3B20: ERROR (usage), No parent specified for NEW_PIPE/NEW_PORT!
+0x0C3B60: ERROR (usage), parent specified, for NEW_ALL!
+0x0C3BA0: ERROR (mem alloc), unable to allocate a display context
+0x0C3BD9: Unsupported Alloc type 0x%lx
+0x0C3C00: (alloc), unable to alloc port (port_type=0x%lx)
+0x0C3C40: (alloc), unable to alloc display plane.
+0x0C3C80: (alloc), unable to alloc pipe
+0x0C3C9F: End of display list reached!
+0x0C3CC0: Error, memory allocation for cursor_info failed.
+0x0C3D00: Error, invalid display passed.
+0x0C3D20: Critical error: both fb_info, pt_info were NULL.
+0x0C3D60: ERROR, unable to alloc a fb_info struct in pipe.
+0x0C3DA0: ERROR, unable to alloc a pt_info struct in pipe.
+0x0C3DE0: Cannot recover I2C error.
+0x0C3E00: Ring Timeout...
+0x0C3E20: Ring Buffer Lockup in rb_reserve.
+0x0C3E43: Reservation exceeded!
+0x0C3E60: TAIL 0x%lx is not correctly aligned!
+0x0C3E86: TAIL 0x%lx is in Dead Zone!
+0x0C3EC0: Could not alloc region for hw context
+0x0C3F00: Could not convert HW context to phys address
+0x0C3F2E: Could not initialize context
+0x0C3F4C: Timeout waiting for sync
+0x0C3F80: Error, Unable to obtain ring buffer pointer!
+0x0C3FC0: Could not allocate space on ring, possible lockup
+0x0C4000: Ring Timeout...
+0x0C4020: Ring Buffer Lockup in rb_reserve.
+0x0C4043: Reservation exceeded!
+0x0C4060: TAIL 0x%lx is not correctly aligned!
+0x0C4086: TAIL 0x%lx is in Dead Zone!
+0x0C40C0: Ring Timeout...
+0x0C40E0: Ring Buffer Lockup in rb_reserve.
+0x0C4103: Reservation exceeded!
+0x0C4120: TAIL 0x%lx is not correctly aligned!
+0x0C4146: TAIL 0x%lx is in Dead Zone!
+0x0C4180: Ring Timeout...
+0x0C41A0: Ring Buffer Lockup in rb_reserve.
+0x0C41C3: Reservation exceeded!
+0x0C41E0: TAIL 0x%lx is not correctly aligned!
+0x0C4206: TAIL 0x%lx is in Dead Zone!
+0x0C4223: addr: %p  !=  %8.8lx
+0x0C4240: CX25873 Port Driver
+0x0C4260: pdi.c:CX873_PD_INIT pd_register error: %i
+0x0C42A0: pdfopcl.c:PDFOpen Error: driver already open: only 1 device supported.
+0x0C4300: pdfopcl.c:PDFOpen Error: Received null callback.
+0x0C4340: pdfopcl.c:PDFOpen Error: Received null context, cannot allocate a context.
+0x0C43A0: pdfopcl.c:PDFOpen Error: Unable to allocate memory for port driver context.
+0x0C4400: pdfopcl.c:PDFOpen Error: device ID %i not supported
+0x0C4440: pdfopcl.c:PDFInitDevice device already inited; ignoring
+0x0C4480: pdfopcl.c:PDFClose Error: bad context
+0x0C44C0: pdfmode.c:doTVFormat unsupported TV format: %i
+0x0C4600: pdfattr.c:SetAttrs unknown attribute type %i
+0x0C462F: pdfattr.c:SetAttrs fails %i
+0x0C4660: pdfattr.c:AttrValFromIndex zero index
+0x0C46A0: pdfattr.c:AttrValFromIndex SCALE index too high %i
+0x0C46E0: pdfattr.c:AttrValFromIndex TV OUT index too high %i
+0x0C4720: pdfattr.c:AttrValFromIndex TV FORMAT index too high %i
+0x0C4760: pdfattr.c:AttrValFromIndex cannot handle this attribute ID (%i) as list
+0x0C47C0: pdfattr.c:fillAttrList unknown attribute type %i
+0x0C4800: pdfattr.c:fillCurrentValue unsupported attribute id: %i
+0x0C4880: pdfattr.c:setRangeAttr cannot handle this attribute as range: %i
+0x0C4920: pdfattr.c:setBoolAttr cannot handle this attribute as boolean: %i
+0x0C4980: pdfattr.c:setListAttr current index is 0
+0x0C49C0: pdfattr.c:setListAttr list value %i (%s) is not supported
+0x0C4A00: pdfattr.c:setListAttr cannot handle this attribute as list: %i
+0x0C4A40: pdfattr.c:setListAttr id %i: current index is too big %i>%i
+0x0C4A80: pdfattr.c:setTVOut invalid value: %i
+0x0C4AC0: pdfattr.c:setMacrovision unsupported TV standard: 0X%X
+0x0C4B00: pdfattr.c:numValues no value in %i list attribute
+0x0C4B40: pdfpower.c:PDFSetPower Error: Invalid power state received %i
+0x0C4B80: pdfsarest.c:PDFRestore error writing registers: %i
+0x0C4DE0: Error: No room in IRQ table to add entry for device %02x:%02x:%02x
+0x0C4E40: pciIsBridge(bus, dev, func)
+0x0C4E5C: pci_alloc.c
+0x0C4E68: Assert failed at %s:%d (%s)
+0x0C4EA0: Error: Link %d for PCI device %X:%X:%X exceeds maximum (%d)
+0x0F38CF: fXf[fYfZf^f_f]
+0x0F3957: L$^fXf
+0x0F3FE0: counter <= 2
+0x0F3FED: 8254.c
+0x0F3FF4: Assert failed at %s:%d (%s)
+0x0F4011: mode <= 5
+0x0F401B: counterValue <= 0xFFFF
+0x0F4170: irq < 16
+0x0F4179: 8259.c
+0x0F4180: Assert failed at %s:%d (%s)
+0x0F4780: map->maxDesc > 0
+0x0F4791: addr_map.c
+0x0F479C: Assert failed at %s:%d (%s)
+0x0F47C0: map->length + 1 < map->maxDesc
+0x0F6121: C,Ph@b
+0x0F6141: Unhandled real mode interrupt!
+0x0F6161: Vector: 0x%02X
+0x0F6171: Stack:
+0x0F6179:    %08x:
+0x0F618A: CS:IP = %04x:%04x
+0x0F619D: SS:ESP = %04x:%08x
+0x0F61C0: EAX = %08x  EBX = %08x  ECX = %08x  EDX = %08x
+0x0F6200: ESI = %08x  EDI = %08x  EBP = %08x  FLG = %08x
+0x0F6240: DS  = %04x      ES =  %04x      FS  = %04x      GS  = %04x
+0x0F6630: nsec <= 4000000
+0x0F6640: delay.c
+0x0F6648: Assert failed at %s:%d (%s)
+0x0F7208:  9 9 9 9
+0x0F7398: secondArrayIndex <= ALT
+0x0F73B0: kbd_mgr.c
+0x0F73BA: Assert failed at %s:%d (%s)
+0x0F73D7: firstArrayIndex <= 14
+0x0F95C0: row < NUMBER_ROWS
+0x0F95D2: video.c
+0x0F95DA: Assert failed at %s:%d (%s)
+0x0F9600: col < videoState->numberColumns
+0x0FF3A1: @f]fXf

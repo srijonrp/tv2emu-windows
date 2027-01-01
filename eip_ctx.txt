@@ -1,0 +1,25 @@
+== 0x00009f0d ==
+x[K[Dxp[K[D[Dxp [K[D[D[Dxp /[K[D[D[D[Dxp /1[K[D[D[D[D[Dxp /16[K[D[D[D[D[D[Dxp /16w[K[D[D[D[D[D[D[Dxp /16wx[K[D[D[D[D[D[D[D[Dxp /16wx [K[D[D[D[D[D[D[D[D[Dxp /16wx 0[K[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x[K[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x9[K[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x9f[K[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x9f0[K[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x9f0d[K
+0000000000009f0d: 0x00000000 0x00000000 0x00000000 0x00000000
+0000000000009f1d: 0x00000000 0x00000000 0x00000000 0x00000000
+0000000000009f2d: 0x00000000 0x00000000 0x00000000 0x00000000
+0000000000009f3d: 0x00000000 0x00000000 0x00000000 0x00000000
+(qemu) 
+== 0x00829e8d ==
+x[K[Dxp[K[D[Dxp [K[D[D[Dxp /[K[D[D[D[Dxp /1[K[D[D[D[D[Dxp /16[K[D[D[D[D[D[Dxp /16w[K[D[D[D[D[D[D[Dxp /16wx[K[D[D[D[D[D[D[D[Dxp /16wx [K[D[D[D[D[D[D[D[D[Dxp /16wx 0[K[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x[K[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x8[K[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x82[K[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829[K[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829e[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829e8[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829e8d[K
+0000000000829e8d: 0x83c0b60f 0x835b20c4 0x83c318c4 0x8b5318ec
+0000000000829e9d: 0x8324245c 0xb60ff8c4 0x50302444 0x0ff4c483
+0000000000829ead: 0x382444bf 0xff9de850 0xc483ffff 0x031c8d10
+0000000000829ebd: 0x53dbb70f 0xffed9ee8 0x10c483ff 0x18c4835b
+(qemu) 
+== 0x00829f0d ==
+x[K[Dxp[K[D[Dxp [K[D[D[Dxp /[K[D[D[D[Dxp /1[K[D[D[D[D[Dxp /16[K[D[D[D[D[D[Dxp /16w[K[D[D[D[D[D[D[Dxp /16wx[K[D[D[D[D[D[D[D[Dxp /16wx [K[D[D[D[D[D[D[D[D[Dxp /16wx 0[K[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x[K[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x8[K[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x82[K[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829[K[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829f[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829f0[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /16wx 0x829f0d[K
+0000000000829f0d: 0x20c483ff 0x835f5e5b 0x83c310c4 0x565720ec
+0000000000829f1d: 0x247c8b53 0x245c8a34 0xf8c48338 0x74bf0f57
+0000000000829f2d: 0xe8563c24 0xffffff33 0xd888c288 0xd020d0f6
+0000000000829f3d: 0x0ff8c483 0x8350c0b6 0xe856f4c4 0xffffff07
+(qemu) 
+верхн€€ копи€:
+x[K[Dxp[K[D[Dxp [K[D[D[Dxp /[K[D[D[D[Dxp /4[K[D[D[D[D[Dxp /4w[K[D[D[D[D[D[Dxp /4wx[K[D[D[D[D[D[D[Dxp /4wx [K[D[D[D[D[D[D[D[Dxp /4wx 0[K[D[D[D[D[D[D[D[D[Dxp /4wx 0x[K[D[D[D[D[D[D[D[D[D[Dxp /4wx 0xf[K[D[D[D[D[D[D[D[D[D[D[Dxp /4wx 0xff[K[D[D[D[D[D[D[D[D[D[D[D[Dxp /4wx 0xfff[K[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /4wx 0xffff[K[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /4wx 0xffff3[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /4wx 0xffff30[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /4wx 0xffff300[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dxp /4wx 0xffff3000[K
+00000000ffff3000: 0x00f88366 0xfeeb0274 0x01b866fa 0x66000000
+(qemu) 

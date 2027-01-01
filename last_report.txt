@@ -1,0 +1,19 @@
+
+================== ОТЧЁТ ==================
+-- POST/регистры (последний замер):
+   (регистры не получены — смотри tail monitor_out.txt)
+-- СЕРИАЛ НЕ ПУСТ (serial.txt):
+   POST Err 0x8A (138)
+   #POST error: 138
+   #-- Сериал: serial2.txt пуст
+-- Хвост qemu.log (последний незакрытый je):
+   незакрытый je по адресу 0x810842
+-- Следующий шаг:
+  ./tv2run.sh patch 0x810842 EB
+===========================================
+screen.ppm  (640x480)  ->  screen.bmp
+screen2.ppm  (640x480)  ->  screen2.bmp
+screen4.ppm  (640x480)  ->  screen4.bmp
+screen5.ppm  (640x480)  ->  screen5.bmp
+screen6.ppm  (640x480)  ->  screen6.bmp
+screen7.ppm  (640x480)  ->  screen7.bmp

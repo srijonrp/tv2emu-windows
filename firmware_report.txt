@@ -1,0 +1,56 @@
+блок 0x0: энтропия=6.22 prologs=0 strings=93 -> данные
+блок 0x10000: энтропия=6.42 prologs=1 strings=56 -> данные
+блок 0x20000: энтропия=6.35 prologs=0 strings=33 -> данные
+блок 0x30000: энтропия=6.44 prologs=1 strings=70 -> данные
+блок 0x40000: энтропия=6.51 prologs=55 strings=44 -> КОД
+блок 0x50000: энтропия=6.34 prologs=421 strings=22 -> КОД
+блок 0x60000: энтропия=7.65 prologs=81 strings=373 -> КОД
+блок 0x70000: энтропия=7.94 prologs=0 strings=71 -> СЖАТО/ХАОС
+блок 0x80000: энтропия=7.96 prologs=0 strings=111 -> СЖАТО/ХАОС
+блок 0x90000: энтропия=7.92 prologs=0 strings=112 -> СЖАТО/ХАОС
+блок 0xA0000: энтропия=7.94 prologs=0 strings=97 -> СЖАТО/ХАОС
+блок 0xB0000: энтропия=7.71 prologs=0 strings=427 -> СЖАТО/ХАОС
+блок 0xC0000: энтропия=2.54 prologs=0 strings=289 -> СТРОКИ
+блок 0xD0000: энтропия=-0.00 prologs=0 strings=0 -> данные
+блок 0xE0000: энтропия=-0.00 prologs=0 strings=0 -> данные
+блок 0xF0000: энтропия=4.10 prologs=241 strings=37 -> КОД
+LOG? 0x062F03: ************          No ethernet cable detected
+LOG? 0x0631B4: POST error: %d
+LOG? 0x0647E0: Loopback test failed to prep %d
+LOG? 0x064820: Loopback test failed to connect %d
+LOG? 0x06489B: Loopback test failed
+LOG? 0x0648C0: Loopback test failed, no response
+LOG? 0x064900: Loopback test failed, sent 0x%02X got back 0x%02X
+LOG? 0x0BD080: Link detected = %d, speed = %d
+LOG? 0x0BD120: dev 0, func 0, bad device kPCI_SubClassCode 0x%04x
+LOG? 0x0BD180: dev 0, func 0, bad device kPCI_BaseClassCode 0x%04x
+LOG? 0x0BD240: dev 2, func 0, bad kPCI_Device_ID_Reg 0x%04x
+LOG? 0x0BD280: dev 2, func 0, bad kPCI_SubClassCode 0x%04x
+LOG? 0x0BD520: Testing %s serial port (is inited %d)
+LOG? 0x0BD560: HWInitSerialPort port %d failed
+LOG? 0x0BD5DB: hi failed
+LOG? 0x0BD5E6: hi DDSR failed
+LOG? 0x0BD5F6: lo failed
+LOG? 0x0BD601: lo DDSR failed
+LOG? 0x0BD623: hi DCTS failed
+LOG? 0x0BD633: lo DCTS failed
+LOG? 0x0BD668: hi DDCD failed
+LOG? 0x0BD678: lo DDCD failed
+LOG? 0x0BD9BD: HW_InitAudio failed
+LOG? 0x0BDA87: video enc write %X failed %X
+LOG? 0x0BDCA0: compare failed wrote: %X read: %X at %X
+LOG? 0x0BDCE0: march 1 failed wrote: %X read: %X at %X
+LOG? 0x0BDD20: march 0 failed wrote: %X read: %X at %X
+LOG? 0x0BDD60: sparse compare (%s) failed wrote: %X read: %X at %X
+LOG? 0x0BDD95: InitHeap failed
+LOG? 0x0BDE25: CFST failed %X
+LOG? 0x0BDE4B: TestFlashSector %d failed
+LOG? 0x0BDF60: modem serial port test failed
+LOG? 0x0BE00E: CMOS mem fail %X %X %X
+LOG? 0x0BE274: PICTest failed
+LOG? 0x0BE29F: reset fail
+LOG? 0x0BE2CB: HW_TestGraphics failed
+LOG? 0x0BE321: POST Err 0x%02X (%d)
+LOG? 0x0BE373: failed.
+LOG? 0x0BE529: SouthBridge test failed
+LOG? 0x0BE580: Displaying received IR codes. Hit any key to stop.

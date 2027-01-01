@@ -1,0 +1,5 @@
+QEMU 4.0.0 monitor - type 'help' for more information
+(qemu) dsp_init
+dsp_init
+c[K
+(qemu) 
